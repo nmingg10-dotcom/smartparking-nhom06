@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SmartParking.vn — Cổng Quản trị Điều hành (Admin Portal)</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/admin.css?v=5" />
+</head>
+<body>
+  <!-- Toast notification container -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- 1. MÀN HÌNH CHẶN BẢO MẬT LỚP 1 (HTTP 403 GATE BLOCKED) -->
+  <section id="screen-gate-blocked" class="auth-screen hidden">
+    <div class="auth-card auth-card-danger">
+      <div class="auth-badge badge-danger">403 FORBIDDEN — BẢO MẬT LỚP 1</div>
+      <div class="auth-icon-circle danger">🔒</div>
+      <h1>Từ chối truy cập Cổng Quản trị</h1>
+      <p class="auth-desc">
+        Khu vực <strong>SmartParking.vn Admin Portal</strong> được bảo vệ bằng cơ chế <strong>xác thực 02 lớp</strong>.
+        Thiết bị hiện tại chưa được cấp khóa truy cập Lớp 1 (<code>X-Admin-Owner-Key</code>) hoặc không chạy trên máy điều hành nội bộ.
+      </p>
+      <div class="auth-notice-box">
+        <strong>Hướng dẫn dành cho Giảng viên / Ban điều hành:</strong><br />
+        Vui lòng truy cập bằng <strong>Đường dẫn Quản trị riêng</strong> kèm khóa Lớp 1 được cung cấp trong Tài liệu Hướng dẫn sử dụng (<code>UG-v1.0</code>).
+      </div>
+      <div class="auth-actions">
+        <a href="/" class="btn btn-outline">← Quay về Cổng Người dùng công khai</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. MÀN HÌNH ĐĂNG NHẬP QUẢN TRỊ VIÊN -->
+  <section id="screen-login" class="auth-screen hidden">
+    <div class="auth-card">
+      <div class="auth-badge badge-primary">CỔNG QUẢN TRỊ ĐIỀU HÀNH — PHIÊN 8 GIỜ</div>
+      <div class="brand-lockup">
+        <span class="brand-mark">SP</span>
+        <div>
+          <div class="brand-title">SmartParking.vn</div>
+          <div class="brand-sub">Trung tâm Điều hành & Giám sát Bãi đỗ xe Hà Nội</div>
+        </div>
+      </div>
+      <div class="gate-status-pill">🔐 Yêu cầu tài khoản Quản trị viên (X-Admin-Token)</div>
+      <form id="admin-login-form" class="login-form">
+        <div class="form-group">
+          <label for="login-username">Tên đăng nhập Quản trị viên</label>
+          <input type="text" id="login-username" placeholder="Nhập tài khoản (vd: admin)" autocomplete="username" required />
+        </div>
+        <div class="form-group">
+          <label for="login-password">Mật khẩu</label>
+          <input type="password" id="login-password" placeholder="Nhập mật khẩu" autocomplete="current-password" required />
+        </div>
+        <div id="login-error" class="form-error hidden"></div>
+        <button type="submit" id="login-submit-btn" class="btn btn-primary btn-block">
+          Đăng nhập Cổng Quản trị →
+        </button>
+      </form>
+      <div class="auth-footer-note">
+        Hệ thống áp dụng giới hạn tần suất (<code>HTTP 429</code> — khóa 60s nếu sai quá 5 lần) và tự động ghi Nhật ký kiểm toán an ninh.
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. GIAO DIỆN CHÍNH CỔNG QUẢN TRỊ ĐIỀU HÀNH (CHỈ TẬP TRUNG QUẢN LÝ) -->
+  <div id="admin-shell" class="admin-shell hidden">
+    <!-- Sidebar cố định bên trái -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand-mark">SP</div>
+        <div>
+          <div class="sidebar-brand">SmartParking</div>
+          <div class="sidebar-role">Admin Operations v2.4</div>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav">
+        <div class="nav-group-label">ĐIỀU HÀNH TRỰC TIẾP</div>
+        <button class="side-link active" data-section="overview">
+          <span class="nav-ico">📊</span>
+          <span>Tổng quan Vận hành</span>
+        </button>
+        <button class="side-link" data-section="bookings">
+          <span class="nav-ico">🚧</span>
+          <span>Barrier & Đơn đặt chỗ</span>
+          <span id="badge-active-bookings" class="side-pill">0</span>
+        </button>
+        <button class="side-link" data-section="floor-map">
+          <span class="nav-ico">🗺️</span>
+          <span>Sơ đồ 2D & Ô đỗ</span>
+        </button>
+
+        <div class="nav-group-label">CẤU HÌNH & KIỂM TOÁN</div>
+        <button class="side-link" data-section="lots">
+          <span class="nav-ico">🏢</span>
+          <span>110 Bãi đỗ & Bảng giá</span>
+        </button>
+        <button class="side-link" data-section="logs">
+          <span class="nav-ico">🛡️</span>
+          <span>Nhật ký & An ninh</span>
+        </button>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="admin-user-box">
+          <div class="avatar-dot">AD</div>
+          <div class="admin-user-meta">
+            <div id="sidebar-admin-name" class="admin-user-name">admin</div>
+            <div class="admin-user-status">● Trực tuyến (Session Token)</div>
+          </div>
+        </div>
+        <div class="sidebar-footer-actions">
+          <a href="/" target="_blank" rel="noopener" class="btn btn-ghost btn-sm btn-block">↗ Mở Cổng Người dùng</a>
+          <button id="btn-admin-logout" class="btn btn-danger-soft btn-sm btn-block">Đăng xuất phiên</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Khu vực nội dung chính -->
+    <div class="main-wrapper">
+      <!-- Topbar -->
+      <header class="topbar">
+        <div class="topbar-left">
+          <h1 id="topbar-title">Tổng quan Vận hành</h1>
+          <span id="topbar-subtitle" class="topbar-sub">Mạng lưới 110 bãi đỗ trọng điểm • 22 phường nội thành Hà Nội</span>
+        </div>
+        <div class="topbar-right">
+          <label class="autorefresh-toggle" title="Tự động đồng bộ dữ liệu mỗi 15 giây">
+            <input type="checkbox" id="toggle-autorefresh" checked />
+            <span>Tự đồng bộ 15s</span>
+          </label>
+          <span id="last-sync-label" class="sync-badge">Đang tải...</span>
+          <button id="btn-manual-refresh" class="btn btn-outline btn-sm">↻ Làm mới</button>
+        </div>
+      </header>
+
+      <!-- Nội dung từng Mô-đun -->
+      <main class="content-area">
+        <!-- MÔ-ĐUN 1: TỔNG QUAN VẬN HÀNH (EXECUTIVE ANALYTICS DASHBOARD) -->
+        <section id="sec-overview" class="admin-section active">
+          <!-- Thanh bộ lọc thời kỳ linh hoạt (Phản hồi tức thì <5ms trên RAM) -->
+          <div class="overview-filter-bar">
+            <div class="filter-left-group">
+              <div class="period-pills" id="overview-period-pills">
+                <button type="button" class="period-pill" data-days="1">Hôm nay</button>
+                <button type="button" class="period-pill" data-days="7">7 ngày</button>
+                <button type="button" class="period-pill active" data-days="14">14 ngày</button>
+                <button type="button" class="period-pill" data-days="30">30 ngày</button>
+                <button type="button" class="period-pill" data-days="0">Tất cả</button>
+              </div>
+              <div class="date-range-picker" title="Chọn khoảng thời gian tùy ý để đối chiếu doanh thu">
+                <span class="dr-label">Từ</span>
+                <input type="date" id="overview-date-from" class="date-input" />
+                <span class="dr-label">đến</span>
+                <input type="date" id="overview-date-to" class="date-input" />
+              </div>
+            </div>
+            <div class="overview-filter-right">
+              <select id="overview-ward-filter" class="select-input">
+                <option value="all">📍 Toàn bộ 22 phường nội thành</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- 4 thẻ KPI Executive có so sánh kỳ trước (+%) -->
+          <div class="kpi-grid">
+            <div class="kpi-card accent-green">
+              <div class="kpi-top-row">
+                <div class="kpi-label">Doanh thu kỳ chọn</div>
+                <span id="kpi-rev-delta" class="delta-pill neutral">--</span>
+              </div>
+              <div id="kpi-revenue" class="kpi-value">--</div>
+              <div class="kpi-sub">Phụ phí quá giờ: <strong id="kpi-overtime-rev">0đ</strong> • TB: <strong id="kpi-aov">0đ</strong>/đơn</div>
+            </div>
+            <div class="kpi-card accent-amber">
+              <div class="kpi-top-row">
+                <div class="kpi-label">Lượt đặt chỗ kỳ chọn</div>
+                <span id="kpi-book-delta" class="delta-pill neutral">--</span>
+              </div>
+              <div id="kpi-total-bookings" class="kpi-value">--</div>
+              <div class="kpi-sub">Tỷ lệ hoàn tất: <strong id="kpi-completion-rate">--%</strong> • Đang đỗ: <strong id="kpi-active-cars">--</strong></div>
+            </div>
+            <div class="kpi-card accent-blue">
+              <div class="kpi-top-row">
+                <div class="kpi-label">Tỷ lệ lấp đầy hiện tại</div>
+                <span class="delta-pill live">LIVE</span>
+              </div>
+              <div id="kpi-occupancy" class="kpi-value">--%</div>
+              <div class="kpi-bar-track"><div id="kpi-occupancy-bar" class="kpi-bar-fill" style="width:0%"></div></div>
+            </div>
+            <div class="kpi-card">
+              <div class="kpi-top-row">
+                <div class="kpi-label">Quy mô ô đỗ sẵn sàng</div>
+                <span id="kpi-maint-badge" class="delta-pill neutral">0 bảo trì</span>
+              </div>
+              <div id="kpi-available-slots" class="kpi-value">--</div>
+              <div class="kpi-sub">Trên tổng <strong id="kpi-total-slots">--</strong> vị trí (<span id="kpi-scope-label">110 bãi</span>)</div>
+            </div>
+          </div>
+
+          <!-- Dải cảnh báo vận hành nhanh -->
+          <div class="alert-strip" id="overview-alert-strip">
+            <div class="alert-strip-left">
+              <span class="alert-dot"></span>
+              <span id="overview-alert-text">Đang kiểm tra trạng thái đơn quá hạn và cảnh báo an ninh...</span>
+            </div>
+            <div class="alert-strip-actions">
+              <button id="btn-overview-expire" class="btn btn-warning btn-sm">⏱ Thu hồi quá 30p</button>
+              <button id="btn-overview-goto-bookings" class="btn btn-primary btn-sm">Mở Điều hành Barrier →</button>
+            </div>
+          </div>
+
+          <!-- Hàng Biểu đồ 1: (1) Doanh thu & Lượt gửi linh hoạt + (2) Donut Cơ cấu thanh toán & Trạng thái -->
+          <div class="analytics-grid-top">
+            <div class="panel">
+              <div class="panel-header chart-header-flex">
+                <div>
+                  <h2 id="rev-chart-title">Biểu đồ Doanh thu &amp; Lượt gửi theo ngày</h2>
+                  <span id="rev-chart-subtitle" class="panel-meta">Di chuột xem chi tiết • Nhấp vào cột ngày để soi khung giờ • Nhấp chú thích để bật/tắt lớp</span>
+                </div>
+                <div class="chart-controls-right">
+                  <button type="button" id="btn-drill-back" class="btn btn-outline btn-sm hidden">← Quay lại tổng kỳ</button>
+                  <div class="granularity-pills" id="chart-granularity-pills">
+                    <button type="button" class="gran-pill active" data-gran="day">Theo ngày</button>
+                    <button type="button" class="gran-pill" data-gran="week">Theo tuần</button>
+                  </div>
+                </div>
+              </div>
+              <div class="chart-legend interactive-legend" id="rev-chart-legend">
+                <button type="button" class="legend-toggle active" data-series="base"><i class="lg-dot lg-blue"></i>Doanh thu vé</button>
+                <button type="button" class="legend-toggle active" data-series="overtime"><i class="lg-dot lg-amber"></i>Phụ phí quá giờ</button>
+                <button type="button" class="legend-toggle active" data-series="bookings"><i class="lg-dot lg-line"></i>Lượt gửi</button>
+              </div>
+              <div class="svg-chart-wrap" id="chart-revenue-daily"></div>
+            </div>
+
+            <div class="panel">
+              <div class="panel-header">
+                <div>
+                  <h2>Cơ cấu Thanh toán &amp; Trạng thái đơn</h2>
+                  <span class="panel-meta">Phân bổ kênh thu &amp; tỷ lệ hoàn tất trong kỳ</span>
+                </div>
+              </div>
+              <div id="chart-payment-donut" class="donut-layout"></div>
+              <div class="status-breakdown-box" id="chart-status-bars"></div>
+            </div>
+          </div>
+
+          <!-- Hàng Biểu đồ 2: (3) Hiệu suất 22 Phường + (4) Điểm nóng bãi sắp đầy & Nhật ký mới -->
+          <div class="dashboard-two-col">
+            <div class="panel">
+              <div class="panel-header">
+                <div>
+                  <h2>Hiệu suất Doanh thu &amp; Lấp đầy theo Phường</h2>
+                  <span class="panel-meta">Xếp hạng Top phường dẫn đầu doanh thu trong kỳ</span>
+                </div>
+              </div>
+              <div id="chart-ward-performance" class="ward-perf-list"></div>
+            </div>
+
+            <div class="panel">
+              <div class="panel-header">
+                <div>
+                  <h2>Điểm nóng bãi sắp đầy &amp; Kiểm toán mới</h2>
+                  <span class="panel-meta">Bấm "Sơ đồ 2D" để điều phối ngay tại điểm nóng</span>
+                </div>
+                <button class="btn btn-link btn-sm" data-jump="logs">Nhật ký →</button>
+              </div>
+              <div id="overview-hotspots" class="hotspot-list"></div>
+              <div class="sub-panel-title">Sự kiện kiểm toán mới nhất</div>
+              <div id="overview-recent-logs" class="compact-log-list compact-log-short"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- MÔ-ĐUN 2: ĐIỀU HÀNH BARRIER & QUẢN LÝ ĐƠN ĐẶT CHỖ -->
+        <section id="sec-bookings" class="admin-section">
+          <!-- Thanh thao tác nhanh Barrier -->
+          <div class="panel barrier-panel">
+            <div class="barrier-header">
+              <div>
+                <h2>Điều hành Cổng Barrier nhanh (Check-in / Check-out)</h2>
+                <p class="muted-text">Nhập hoặc dán Mã vé điện tử (vd: <code>SP-...</code>) để xác nhận xe vào bãi hoặc xuất bãi kèm kiểm soát phụ phí quá giờ 30.000đ/10 phút.</p>
+              </div>
+              <div class="barrier-quick-form">
+                <input type="text" id="barrier-code-input" placeholder="Nhập mã vé SP-..." />
+                <button id="btn-quick-checkin" class="btn btn-primary">✓ Xác nhận Vào bãi</button>
+                <button id="btn-quick-checkout" class="btn btn-success">↗ Xác nhận Ra bãi</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bộ lọc + Danh sách đơn đặt chỗ -->
+          <div class="panel">
+            <div class="panel-toolbar">
+              <div class="toolbar-left">
+                <input type="text" id="booking-search-input" class="search-input" placeholder="🔍 Tìm mã vé, biển số, tên khách, SĐT, tên bãi..." />
+                <select id="booking-status-filter" class="select-input">
+                  <option value="all">Tất cả trạng thái</option>
+                  <option value="booked">Chờ vào bãi (Booked)</option>
+                  <option value="checked_in">Đang đỗ trong bãi</option>
+                  <option value="completed">Đã hoàn thành</option>
+                  <option value="cancelled">Đã hủy / Quá hạn</option>
+                </select>
+              </div>
+              <div class="toolbar-right">
+                <button id="btn-expire-overdue" class="btn btn-warning btn-sm">⏱ Thu hồi quá 30p</button>
+                <button id="btn-export-csv" class="btn btn-outline btn-sm">⬇ Xuất CSV</button>
+              </div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Mã vé & Thời gian</th>
+                    <th>Khách hàng & Biển số</th>
+                    <th>Bãi đỗ & Vị trí</th>
+                    <th>Thanh toán & Phí</th>
+                    <th>Trạng thái</th>
+                    <th class="text-right">Điều hành</th>
+                  </tr>
+                </thead>
+                <tbody id="bookings-tbody">
+                  <tr><td colspan="6" class="empty-cell">Đang tải danh sách đơn đặt chỗ...</td></tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- MÔ-ĐUN 3: GIÁM SÁT SƠ ĐỒ 2D & ĐIỀU PHỐI Ô ĐỖ (KHÔNG CÓ ĐẶT CHỖ) -->
+        <section id="sec-floor-map" class="admin-section">
+          <div class="panel">
+            <div class="panel-toolbar">
+              <div class="toolbar-left floor-selectors">
+                <input type="text" id="map-lot-search" class="search-input" placeholder="🔍 Lọc nhanh trong 110 bãi đỗ..." />
+                <select id="map-lot-select" class="select-input select-wide"></select>
+              </div>
+              <div class="toolbar-right">
+                <div class="legend-inline">
+                  <span class="leg-item"><i class="dot dot-avail"></i>Trống</span>
+                  <span class="leg-item"><i class="dot dot-res"></i>Đã đặt</span>
+                  <span class="leg-item"><i class="dot dot-occ"></i>Đang đỗ</span>
+                  <span class="leg-item"><i class="dot dot-maint"></i>Bảo trì</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="floor-bar">
+              <div id="map-lot-info" class="lot-summary-inline">Chọn bãi đỗ để giám sát sơ đồ 2D thời gian thực...</div>
+              <div id="map-floor-tabs" class="floor-tabs"></div>
+            </div>
+
+            <div class="map-hint-banner">
+              <strong>Chế độ Quản trị (Không đặt chỗ):</strong> Hiển thị đầy đủ biển số xe đang đỗ. Nhấp vào từng ô để <strong>Khóa/Mở bảo trì</strong> hoặc <strong>Check-in / Check-out trực tiếp</strong>.
+            </div>
+
+            <div id="admin-slot-grid" class="slot-grid"></div>
+          </div>
+        </section>
+
+        <!-- MÔ-ĐUN 4: QUẢN LÝ 110 BÃI ĐỖ & BẢNG GIÁ -->
+        <section id="sec-lots" class="admin-section">
+          <div class="panel">
+            <div class="panel-toolbar">
+              <div class="toolbar-left">
+                <input type="text" id="lots-search-input" class="search-input" placeholder="🔍 Tìm tên bãi đỗ, địa chỉ..." />
+                <select id="lots-ward-filter" class="select-input">
+                  <option value="all">Tất cả 22 phường</option>
+                </select>
+                <select id="lots-sort-select" class="select-input">
+                  <option value="occupancy_desc">Sắp xếp: Lấp đầy cao → thấp</option>
+                  <option value="rate_desc">Sắp xếp: Giá cao → thấp</option>
+                  <option value="name_asc">Sắp xếp: Tên A → Z</option>
+                </select>
+              </div>
+              <div class="toolbar-right">
+                <span id="lots-count-label" class="muted-text">110 bãi đỗ</span>
+              </div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>ID</th>
+                    <th>Tên bãi đỗ & Địa chỉ</th>
+                    <th>Phường</th>
+                    <th>Công suất</th>
+                    <th>Đơn giá / giờ</th>
+                    <th class="text-right">Thao tác</th>
+                  </tr>
+                </thead>
+                <tbody id="lots-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+
+        <!-- MÔ-ĐUN 5: NHẬT KÝ HOẠT ĐỘNG & KIỂM TOÁN AN NINH -->
+        <section id="sec-logs" class="admin-section">
+          <div class="panel">
+            <div class="panel-toolbar">
+              <div class="toolbar-left">
+                <input type="text" id="logs-search-input" class="search-input" placeholder="🔍 Tìm mô tả, biển số, IP, sự kiện..." />
+                <select id="logs-action-filter" class="select-input">
+                  <option value="all">Tất cả sự kiện</option>
+                  <option value="SECURITY">Cảnh báo An ninh (Rate Limit / 403)</option>
+                  <option value="ADMIN">Thao tác Quản trị & Đăng nhập</option>
+                  <option value="CHECK">Check-in / Check-out Barrier</option>
+                  <option value="BOOKING">Đặt chỗ / Hủy đơn</option>
+                </select>
+              </div>
+              <div class="toolbar-right">
+                <button id="btn-reset-demo" class="btn btn-danger btn-sm">⚠ Khôi phục dữ liệu Demo</button>
+              </div>
+            </div>
+
+            <div class="table-responsive">
+              <table class="data-table">
+                <thead>
+                  <tr>
+                    <th>Thời gian</th>
+                    <th>Nhóm sự kiện</th>
+                    <th>Bãi đỗ</th>
+                    <th>Chi tiết kiểm toán</th>
+                  </tr>
+                </thead>
+                <tbody id="logs-tbody"></tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- MODAL 1: XÁC NHẬN THU PHỤ PHÍ QUÁ GIỜ KHI CHECK-OUT -->
+  <div id="modal-overtime" class="modal-backdrop hidden">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>⚠ Xác nhận thu Phụ phí quá giờ / Tiền vé tại cổng</h3>
+        <button class="modal-close" data-close="modal-overtime">×</button>
+      </div>
+      <div class="modal-body">
+        <p id="overtime-message" class="overtime-msg"></p>
+        <div class="overtime-summary">
+          <div><span>Thời gian quá giờ:</span><strong id="ot-minutes">--</strong></div>
+          <div><span>Phụ phí quá giờ (30.000đ/10p):</span><strong id="ot-fee">--</strong></div>
+          <div><span>Tiền vé chưa thu:</span><strong id="ot-unpaid">--</strong></div>
+          <div class="ot-total"><span>TỔNG CẦN THU TẠI CỔNG:</span><strong id="ot-total">--</strong></div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-outline" data-close="modal-overtime">Hủy bỏ</button>
+        <button id="btn-confirm-overtime" class="btn btn-success">✓ Đã thu đủ & Hoàn tất Check-out</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: CHỈNH SỬA THÔNG TIN KHÁCH HÀNG / ĐƠN ĐẶT CHỖ -->
+  <div id="modal-edit-booking" class="modal-backdrop hidden">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>Chỉnh sửa thông tin đơn đặt chỗ</h3>
+        <button class="modal-close" data-close="modal-edit-booking">×</button>
+      </div>
+      <form id="form-edit-booking">
+        <input type="hidden" id="edit-booking-id" />
+        <div class="modal-body">
+          <div class="form-group">
+            <label>Họ tên khách hàng</label>
+            <input type="text" id="edit-customer-name" required />
+          </div>
+          <div class="form-group">
+            <label>Số điện thoại</label>
+            <input type="text" id="edit-customer-phone" required />
+          </div>
+          <div class="form-group">
+            <label>Biển số xe</label>
+            <input type="text" id="edit-license-plate" required />
+          </div>
+          <div class="form-group">
+            <label>Loại phương tiện</label>
+            <select id="edit-vehicle-type">
+              <option value="sedan">Sedan 4-5 chỗ</option>
+              <option value="suv">SUV / Crossover 5-7 chỗ</option>
+              <option value="hatchback">Hatchback / Cỡ nhỏ đô thị</option>
+              <option value="mpv">MPV 7 chỗ gia đình</option>
+              <option value="pickup">Xe bán tải</option>
+              <option value="ev">Ô tô điện (EV)</option>
+              <option value="luxury">Xe sang / VIP</option>
+            </select>
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" data-close="modal-edit-booking">Đóng</button>
+          <button type="submit" class="btn btn-primary">Lưu thay đổi</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- MODAL 3: ĐIỀU KHIỂN Ô ĐỖ TRÊN SƠ ĐỒ 2D -->
+  <div id="modal-slot-action" class="modal-backdrop hidden">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="slot-modal-title">Điều phối ô đỗ</h3>
+        <button class="modal-close" data-close="modal-slot-action">×</button>
+      </div>
+      <div class="modal-body" id="slot-modal-body"></div>
+      <div class="modal-footer" id="slot-modal-footer"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 4: CẬP NHẬT ĐƠN GIÁ BÃI ĐỖ -->
+  <div id="modal-edit-rate" class="modal-backdrop hidden">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3>Điều chỉnh đơn giá theo giờ</h3>
+        <button class="modal-close" data-close="modal-edit-rate">×</button>
+      </div>
+      <form id="form-edit-rate">
+        <input type="hidden" id="rate-lot-id" />
+        <div class="modal-body">
+          <p id="rate-lot-name" class="muted-text" style="margin-bottom:12px;"></p>
+          <div class="form-group">
+            <label for="rate-value-input">Đơn giá mới (VNĐ / giờ)</label>
+            <input type="number" id="rate-value-input" min="5000" max="200000" step="1000" required />
+          </div>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-outline" data-close="modal-edit-rate">Hủy</button>
+          <button type="submit" class="btn btn-primary">Cập nhật giá</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <script src="/js/admin.js?v=6"></script>
+</body>
+</html>

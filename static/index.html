@@ -1,0 +1,661 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>SmartParking.vn - Hệ Thống Đặt Chỗ Đỗ Xe Thông Minh & Tiện Ích Đô Thị</title>
+  <link rel="stylesheet" href="css/styles.css?v=47">
+</head>
+<body>
+
+  <!-- HEADER & NAVIGATION -->
+  <header>
+    <div class="header-container">
+      <a href="#" class="brand" onclick="switchTab('booking'); return false;">
+        <div class="brand-icon">🅿️</div>
+        <div class="brand-text">
+          <h1>SmartParking.vn</h1>
+          <p>Nền tảng đặt chỗ & điều phối đỗ xe thông minh Hà Nội</p>
+        </div>
+      </a>
+
+      <nav class="nav-tabs">
+        <button class="nav-btn active" data-tab="booking">
+          <span>🚗</span> Đặt Chỗ Đỗ Xe
+        </button>
+        <button class="nav-btn" data-tab="ticket">
+          <span>🎫</span> Tra Cứu Vé Điện Tử
+        </button>
+      </nav>
+
+      <div class="header-badge">
+        <span class="pulse-dot"></span>
+        <span>Hệ thống trực tuyến (Live)</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- MAIN CONTENT AREA -->
+  <main>
+
+    <!-- ========================================== -->
+    <!-- TAB 1: ĐẶT CHỖ ĐỖ XE (DRIVER PORTAL)      -->
+    <!-- ========================================== -->
+    <div id="tab-booking" class="tab-pane active">
+
+      <!-- ============================================== -->
+      <!-- TRANG 1: TÌM KIẾM ĐỊA CHỈ & GỢI Ý BÃI ĐỖ XE   -->
+      <!-- ============================================== -->
+      <div id="booking-view-search" class="booking-subview active">
+        <!-- Hero Banner (Cân đối, tinh gọn & hiện đại) -->
+        <section class="hero-banner">
+          <div class="hero-text">
+            <h2>Mạng Lưới Đỗ Xe Thông Minh Đô Thị Hà Nội</h2>
+          </div>
+          <div class="hero-stats">
+            <div class="hero-stat-box">
+              <div class="num" id="hero-stat-wards">22</div>
+              <div class="label">Phường trung tâm</div>
+            </div>
+            <div class="hero-stat-box">
+              <div class="num" id="hero-stat-lots">110</div>
+              <div class="label">Bãi đỗ xe trọng điểm</div>
+            </div>
+            <div class="hero-stat-box">
+              <div class="num" id="hero-stat-slots">6.312</div>
+              <div class="label">Vị trí đỗ trực tuyến</div>
+            </div>
+          </div>
+        </section>
+
+        <!-- BỘ TÌM KIẾM ĐỊA CHỈ & ĐIỂM ĐẾN THÔNG MINH (UNIFIED SEARCH & FILTERS) -->
+        <section class="destination-finder-box">
+          <div class="dest-header">
+            <h3>Bạn Muốn Đến Đâu? Tra Cứu Số Nhà & Tìm Bãi Đỗ Xe Gần Nhất</h3>
+          </div>
+
+          <!-- Thanh tìm kiếm thông minh duy nhất: Số nhà, tên đường, trường ĐH, bệnh viện hoặc tên bãi đỗ -->
+          <div class="address-search-bar-wrap" style="display: flex; gap: 0.5rem; margin-bottom: 0.6rem; flex-wrap: wrap;">
+            <div class="search-input-group" style="flex: 1; min-width: 280px; margin-bottom: 0;">
+              <span class="search-icon-inside">📍</span>
+              <input type="text" id="dest-search-input" class="search-bar-input" 
+                style="padding-left: 2.5rem; background: #f8fafc; border: 1.5px solid #cbd5e1; color: var(--text-main);" 
+                placeholder="Nhập số nhà, nhà riêng, ngõ ngách, tên đường hoặc địa danh (Ví dụ: Số 12 Chùa Bộc, Nhà riêng 45 Nguyễn Chí Thanh, Ngõ 10 Láng Hạ, Royal City...)" 
+                oninput="handleSearchDestinations()"
+                onkeydown="if(event.key==='Enter') handleGeocodeSearch()">
+            </div>
+            <button id="btn-geocode-search" class="btn-primary" onclick="handleGeocodeSearch()" style="width: auto; padding: 0.65rem 1.35rem; white-space: nowrap; display: inline-flex; align-items: center; gap: 0.4rem; font-size: 0.88rem; font-weight: 600; border-radius: var(--radius-sm);">
+              Tìm bãi gần nhất
+            </button>
+          </div>
+
+          <!-- Gợi ý địa chỉ thử nhanh (Tối giản, không icon thừa) -->
+          <div class="quick-address-chips" style="display: flex; gap: 0.45rem; align-items: center; flex-wrap: wrap; margin-bottom: 0.85rem;">
+            <span style="font-size: 0.8rem; color: var(--text-muted, #526071); font-weight: 600;">Gợi ý nhanh:</span>
+            <button type="button" class="quick-chip-btn" onclick="quickSearchAddress('12 Chùa Bộc')">12 Chùa Bộc</button>
+            <button type="button" class="quick-chip-btn" onclick="quickSearchAddress('54 Liễu Giai')">54 Liễu Giai</button>
+            <button type="button" class="quick-chip-btn" onclick="quickSearchAddress('54A Nguyễn Chí Thanh')">54A Nguyễn Chí Thanh</button>
+            <button type="button" class="quick-chip-btn" onclick="quickSearchAddress('24 Hai Bà Trưng')">24 Hai Bà Trưng</button>
+            <button type="button" class="quick-chip-btn" onclick="quickSearchAddress('Vinhomes Royal City')">Royal City</button>
+            <button type="button" class="quick-chip-btn" onclick="quickSearchAddress('Keangnam Landmark 72')">Keangnam 72</button>
+            <button type="button" class="quick-chip-btn" onclick="quickSearchAddress('Trụ sở Tập đoàn Viettel')">Viettel Group</button>
+            <button type="button" class="quick-chip-btn" onclick="quickSearchAddress('Đại học Bách Khoa')">ĐH Bách Khoa</button>
+            <button type="button" class="quick-chip-btn" onclick="quickSearchAddress('Bệnh viện Bạch Mai')">BV Bạch Mai</button>
+          </div>
+
+          <!-- Danh mục Điểm đến (Chỉ gồm các tổ hợp có hạ tầng đỗ xe thương mại - công cộng, không bao gồm khu công vụ) -->
+          <div class="dest-categories-bar" id="dest-categories-pills">
+            <button type="button" class="dest-cat-btn" data-cat="highrise_corp" onclick="filterDestinationCategory('highrise_corp')">Trụ sở, Ngân hàng &amp; Cao ốc (34)</button>
+            <button type="button" class="dest-cat-btn" data-cat="school" onclick="filterDestinationCategory('school')">Đại học &amp; Học viện (23)</button>
+            <button type="button" class="dest-cat-btn" data-cat="hospital" onclick="filterDestinationCategory('hospital')">Bệnh viện &amp; Y tế (17)</button>
+            <button type="button" class="dest-cat-btn" data-cat="food_mall" onclick="filterDestinationCategory('food_mall')">TTTM &amp; Tổ hợp mua sắm (16)</button>
+            <button type="button" class="dest-cat-btn" data-cat="tourism_sight" onclick="filterDestinationCategory('tourism_sight')">Văn hóa &amp; Khu sự kiện (11)</button>
+            <button type="button" class="dest-cat-btn" data-cat="residential" onclick="filterDestinationCategory('residential')">Khu đô thị &amp; Chung cư (9)</button>
+            <button type="button" class="dest-cat-btn" data-cat="all" onclick="filterDestinationCategory('all')">Tất cả địa điểm lớn (110)</button>
+          </div>
+
+          <!-- Các điểm đến đề xuất: Mặc định ẩn, chỉ mở ra khi bấm chọn danh mục hoặc tìm kiếm -->
+          <div class="dest-chips-row" id="dest-chips-container" style="display: none; max-height: 190px; overflow-y: auto; padding-right: 4px;">
+          </div>
+
+          <!-- Banner thông báo điểm đến đang chọn (Hero Destination Card) -->
+          <div id="active-dest-banner" class="active-dest-banner" style="display: none; margin-top: 0.85rem;">
+            <img id="active-dest-thumb" class="active-dest-hero-img" src="/img/landmarks/hoc_vien_ngan_hang.jpg" alt="Điểm đến" loading="lazy" decoding="async">
+            <div class="active-dest-content">
+              <div class="active-dest-badge-row">
+                <span class="active-dest-tag">🎯 ĐIỂM ĐẾN ĐÃ CHỌN</span>
+                <span id="active-dest-ward-tag" class="active-dest-ward-tag">📍 Phường Quang Trung</span>
+              </div>
+              <h3 id="active-dest-title" class="active-dest-heading">Học viện Ngân hàng</h3>
+              <p id="active-dest-addr" class="active-dest-sub">Số 12 Chùa Bộc, P. Quang Trung</p>
+              <div class="active-dest-meta-hint">
+                <span>🚶 Bán kính đi bộ: <b>Tối đa 500m</b></span> • <span>🏆 Ưu tiên bãi xe & tầng hầm tại chỗ gần nhất</span>
+              </div>
+            </div>
+            <button class="clear-dest-btn" onclick="clearSelectedDestination(true)" title="Chọn địa điểm khác">✕ Đổi địa điểm</button>
+          </div>
+
+
+        </section>
+
+      <!-- Danh sách Bãi đỗ xe -->
+      <section id="lots-list-section">
+        <div class="section-title lots-title-bar">
+          <h3 class="lots-section-heading">
+            <span class="heading-pin">📍</span>
+            <span class="heading-label">Danh Sách Bãi Xe Khả Dụng</span>
+            <span id="lots-count-badge" class="lots-count-pill">110 bãi</span>
+          </h3>
+        </div>
+        <div id="lots-container" class="lots-grid">
+          <!-- Skeleton Loading Card hiển thị mượt mà trước khi JS load xong -->
+          <div class="lot-card lot-card-skeleton">
+            <div class="skeleton-img-placeholder"></div>
+            <div class="lot-body" style="padding: 1.25rem;">
+              <div class="skeleton-line-shimmer" style="height: 18px; width: 60%; margin-bottom: 0.75rem;"></div>
+              <div class="skeleton-line-shimmer" style="height: 14px; width: 85%; margin-bottom: 1rem;"></div>
+              <div class="skeleton-line-shimmer" style="height: 36px; width: 100%;"></div>
+            </div>
+          </div>
+          <div class="lot-card lot-card-skeleton">
+            <div class="skeleton-img-placeholder"></div>
+            <div class="lot-body" style="padding: 1.25rem;">
+              <div class="skeleton-line-shimmer" style="height: 18px; width: 60%; margin-bottom: 0.75rem;"></div>
+              <div class="skeleton-line-shimmer" style="height: 14px; width: 85%; margin-bottom: 1rem;"></div>
+              <div class="skeleton-line-shimmer" style="height: 36px; width: 100%;"></div>
+            </div>
+          </div>
+          <div class="lot-card lot-card-skeleton">
+            <div class="skeleton-img-placeholder"></div>
+            <div class="lot-body" style="padding: 1.25rem;">
+              <div class="skeleton-line-shimmer" style="height: 18px; width: 60%; margin-bottom: 0.75rem;"></div>
+              <div class="skeleton-line-shimmer" style="height: 14px; width: 85%; margin-bottom: 1rem;"></div>
+              <div class="skeleton-line-shimmer" style="height: 36px; width: 100%;"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div> <!-- Hết View 1: Tìm kiếm & Gợi ý bãi đỗ -->
+
+    <!-- ============================================== -->
+    <!-- TRANG 2: CHI TIẾT BÃI XE, SƠ ĐỒ 2D & ĐẶT CHỖ   -->
+    <!-- ============================================== -->
+    <div id="booking-view-detail" class="booking-subview" style="display: none;">
+      <!-- Thanh điều hướng quay lại danh sách bãi xe -->
+      <div class="detail-navigation-bar">
+        <button class="back-btn" onclick="backToSearchView()">
+          <span>←</span> Quay lại danh sách bãi xe
+        </button>
+        <div class="breadcrumb-trail">
+          <span>Tìm kiếm bãi xe</span> &gt; <b id="detail-breadcrumb-lot-name">Chi tiết bãi xe</b>
+        </div>
+      </div>
+
+      <!-- Khung tổng quan chi tiết Bãi xe đang chọn -->
+      <div id="lot-overview-card" class="lot-overview-card">
+        <!-- Render động chi tiết bãi xe từ app.js -->
+      </div>
+
+      <!-- Sơ đồ Bãi xe 2D (Interactive Floor Plan) -->
+      <section class="floor-plan-card">
+        <div class="plan-header">
+          <div>
+            <h3 style="font-size: 1.25rem;">
+              <span>🗺️</span> Sơ Đồ Vị Trí Đỗ Xe Trực Quan 2D: <span id="active-lot-name" style="color: #38bdf8;">Đang tải...</span>
+            </h3>
+            <p style="font-size: 0.85rem; color: var(--text-muted); margin-top: 4px;">
+              Nhấp vào một <b>ô màu xanh (SẴN SÀNG)</b> để tiến hành đặt chỗ ngay lập tức.
+            </p>
+          </div>
+
+          <!-- Bộ lọc tầng -->
+          <div class="floor-selectors" id="floor-selectors">
+            <!-- Nút chọn tầng render động -->
+          </div>
+        </div>
+
+        <!-- Chú thích màu sắc (Legend) -->
+        <div class="slot-legend" style="margin-bottom: 1rem;">
+          <div class="legend-item"><div class="legend-color legend-available"></div> <span>Trống (Sẵn sàng)</span></div>
+          <div class="legend-item"><div class="legend-color legend-occupied"></div> <span>Đang có xe đỗ</span></div>
+          <div class="legend-item"><div class="legend-color legend-reserved"></div> <span>Đã đặt trước</span></div>
+          <div class="legend-item"><div class="legend-color legend-maintenance"></div> <span>Bảo trì</span></div>
+          <div class="legend-item"><div class="legend-color legend-ev"></div> <span>⚡ Trạm sạc EV</span></div>
+          <div class="legend-item"><div class="legend-color legend-vip"></div> <span>👑 Ô VIP ưu tiên</span></div>
+        </div>
+
+        <!-- Ma trận các ô đỗ xe -->
+        <div class="parking-matrix-wrapper" id="parking-matrix">
+          <!-- Render động các slot từ app.js -->
+        </div>
+      </section>
+    </div> <!-- Hết View 2: Sơ đồ 2D & Đặt chỗ -->
+  </div> <!-- Hết Tab 1: Đặt chỗ -->
+
+    <!-- ========================================== -->
+    <!-- TAB 2: TRA CỨU VÉ ĐIỆN TỬ (BẢO MẬT PII)    -->
+    <!-- ========================================== -->
+    <div id="tab-ticket" class="tab-pane">
+      <div style="max-width: 740px; margin: 0 auto;">
+        <div class="hero-banner" style="margin-bottom: 1.5rem;">
+          <div>
+            <h2>Tra Cứu Vé Điện Tử &amp; Trạng Thái Gửi Xe</h2>
+            <p>Xác thực bằng Biển số xe (hoặc Mã vé) kèm 4 số cuối SĐT chủ xe để bảo vệ quyền riêng tư thông tin cá nhân.</p>
+          </div>
+        </div>
+
+        <div style="background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 1.5rem;">
+          <div style="display: grid; grid-template-columns: 2fr 1.2fr auto; gap: 0.75rem; align-items: end;" class="ticket-search-grid">
+            <div>
+              <label class="form-label" for="search-ticket-input">Biển số xe hoặc Mã vé *</label>
+              <input type="text" id="search-ticket-input" class="form-input" placeholder="Ví dụ: 30A-987.65 hoặc SP-20261113-XXXX" onkeydown="if(event.key==='Enter') searchTicket()">
+            </div>
+            <div>
+              <label class="form-label" for="search-ticket-phone4">4 số cuối SĐT chủ xe *</label>
+              <input type="tel" id="search-ticket-phone4" class="form-input" maxlength="4" inputmode="numeric" placeholder="VD: 5678" onkeydown="if(event.key==='Enter') searchTicket()">
+            </div>
+            <button class="btn-primary" onclick="searchTicket()" style="width: auto; padding: 0.65rem 1.4rem; white-space: nowrap; height: 42px;">
+              🔍 Tra Cứu
+            </button>
+          </div>
+          <p style="font-size: 0.8rem; color: var(--text-muted); margin-top: 0.65rem; line-height: 1.5;">
+            🔒 <b>Quy định bảo mật &amp; vận hành:</b> Bắt buộc nhập đúng <b>4 số cuối SĐT</b> đăng ký vé (sai quá 5 lần sẽ tạm khóa 60 giây). Quá giờ hẹn rời bãi bị phạt <b>30.000đ / mỗi 10 phút muộn</b>. Thao tác Check-in / Check-out mở Barrier do Quản trị viên trực cổng thực hiện.
+          </p>
+
+          <div id="ticket-result-box">
+            <!-- Render kết quả tra cứu vé đã che ẩn PII -->
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </main>
+
+  <!-- ========================================== -->
+  <!-- MODAL ĐẶT CHỖ (BOOKING MODAL)             -->
+  <!-- ========================================== -->
+  <div id="booking-modal" class="modal-overlay">
+    <div class="modal-card">
+      <div class="modal-header">
+        <h4 id="modal-slot-title">🚗 Đặt chỗ ô đỗ xe</h4>
+        <button class="close-btn" onclick="closeBookingModal()">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <form id="booking-form" onsubmit="submitBooking(event)">
+          <div style="background: var(--bg-card-hover, #f8fafc); padding: 0.8rem; border-radius: var(--radius-sm); margin-bottom: 1rem; border: 1px solid var(--border);">
+            <div style="font-size: 0.85rem; color: var(--text-muted);">Bãi đỗ xe:</div>
+            <div id="modal-lot-name" style="font-weight: 700; color: var(--text-main, #111c2d); font-size: 1rem;">Đang tải...</div>
+            <div style="font-size: 0.82rem; color: var(--primary, #1D2089); font-weight: 700; margin-top: 2px;" id="modal-rate">15.000 đ / giờ</div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Họ và tên tài xế *</label>
+              <input type="text" id="book-name" class="form-input" placeholder="Nguyễn Văn A" required value="Nguyễn Văn An">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Số điện thoại *</label>
+              <input type="tel" id="book-phone" class="form-input" placeholder="09xxxxxxxx" required value="0988123456">
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label class="form-label">Biển số xe *</label>
+              <input type="text" id="book-plate" class="form-input" placeholder="Ví dụ: 30A-123.45" required value="30K-999.88">
+            </div>
+            <div class="form-group">
+              <label class="form-label">Loại phương tiện</label>
+              <select id="book-vehicle-type" class="form-select">
+                <option value="sedan">🚗 Sedan 4-5 chỗ (Vios, Accent, Mazda 3, Camry...)</option>
+                <option value="suv">🚙 SUV / Crossover 5-7 chỗ (CX-5, CR-V, SantaFe, Everest...)</option>
+                <option value="hatchback">🚗 Hatchback / Cỡ nhỏ đô thị (Morning, i10, Fadil, Wigo...)</option>
+                <option value="mpv">🚐 MPV 7 chỗ gia đình (Xpander, Veloz, Carnival, Innova...)</option>
+                <option value="pickup">🛻 Xe bán tải dân dụng (Ford Ranger, Hilux, Triton...)</option>
+                <option value="ev">⚡ Ô tô điện EV - Cần sạc pin (VinFast VF5-VF9...)</option>
+                <option value="luxury">⭐ Xe sang / Cỡ lớn VIP (Mercedes, BMW, Lexus, Audi...)</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Chọn Ngày & Giờ bắt đầu gửi xe linh hoạt -->
+          <div class="booking-time-container">
+            <div class="form-row">
+              <div class="form-group">
+                <div class="form-label-row">
+                  <label class="form-label">📅 Ngày gửi xe</label>
+                  <span class="label-badge-hint">Nhập hoặc chọn</span>
+                </div>
+                <input type="date" id="book-date" class="form-input time-picker-input" required>
+                <div class="quick-pill-row" id="quick-date-pills">
+                  <button type="button" class="quick-pill-btn active" data-date-offset="0">Hôm nay</button>
+                  <button type="button" class="quick-pill-btn" data-date-offset="1">Ngày mai</button>
+                  <button type="button" class="quick-pill-btn" data-date-offset="2">Ngày kia</button>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <div class="form-label-row">
+                  <label class="form-label">🕒 Giờ vào bãi</label>
+                  <span class="label-badge-hint">Gõ giờ tùy ý</span>
+                </div>
+                <input type="time" id="book-time" class="form-input time-picker-input" required>
+                <div class="quick-pill-row" id="quick-time-pills">
+                  <button type="button" class="quick-pill-btn" data-time-action="now">⚡ Vào ngay</button>
+                  <button type="button" class="quick-pill-btn" data-time-action="+15">+15p</button>
+                  <button type="button" class="quick-pill-btn" data-time-action="+30">+30p</button>
+                  <button type="button" class="quick-pill-btn" data-time-action="+60">+1h</button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Thời lượng gửi xe -->
+            <div class="form-group" style="margin-top: 0.85rem;">
+              <div class="form-label-row">
+                <label class="form-label">⏱️ Thời lượng gửi dự kiến</label>
+                <span class="label-badge-hint">Nhập số giờ bất kỳ (1, 1.5, 3,...)</span>
+              </div>
+              <div class="duration-input-wrapper">
+                <button type="button" class="duration-step-btn" id="btn-duration-minus" title="Giảm 30 phút">➖</button>
+                <input type="number" id="book-duration" class="form-input duration-input" min="0.5" max="72" step="0.5" value="2" required>
+                <button type="button" class="duration-step-btn" id="btn-duration-plus" title="Tăng 30 phút">➕</button>
+                <span class="duration-unit-label">giờ</span>
+              </div>
+              <div class="quick-pill-row" id="quick-duration-pills" style="margin-top: 0.4rem;">
+                <button type="button" class="quick-pill-btn" data-duration="1">1h</button>
+                <button type="button" class="quick-pill-btn active" data-duration="2">2h</button>
+                <button type="button" class="quick-pill-btn" data-duration="3">3h</button>
+                <button type="button" class="quick-pill-btn" data-duration="4">4h</button>
+                <button type="button" class="quick-pill-btn" data-duration="8">8h (Cả ngày)</button>
+                <button type="button" class="quick-pill-btn" data-duration="24">24h (1 Ngày)</button>
+              </div>
+            </div>
+
+            <!-- Hidden input đồng bộ dữ liệu gửi lên API -->
+            <input type="hidden" id="book-start-time" name="start_time">
+
+            <!-- Lịch trình trực quan (Visual Timeline Preview) -->
+            <div class="booking-timeline-preview">
+              <div class="timeline-step">
+                <div class="timeline-icon">🟢</div>
+                <div class="timeline-details">
+                  <div class="timeline-label">GIỜ VÀO BÃI</div>
+                  <div class="timeline-value" id="timeline-start-text">--:--</div>
+                </div>
+              </div>
+              <div class="timeline-divider">
+                <span class="timeline-duration-badge" id="timeline-duration-badge">⏱️ 2 giờ</span>
+                <div class="timeline-line"></div>
+              </div>
+              <div class="timeline-step">
+                <div class="timeline-icon">🏁</div>
+                <div class="timeline-details">
+                  <div class="timeline-label">DỰ KIẾN LẤY XE</div>
+                  <div class="timeline-value" id="timeline-end-text">--:--</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Tóm tắt chi phí dự kiến (Yêu cầu 1: Tách rõ Tạm tính, Thuế VAT 10%, Tổng thanh toán) -->
+          <div class="bill-summary">
+            <div class="bill-row">
+              <span>Thời gian gửi:</span>
+              <span id="calc-duration">2 giờ</span>
+            </div>
+            <div class="bill-row">
+              <span>Tạm tính (Tiền thuê chỗ = Đơn giá × Số giờ):</span>
+              <span id="calc-subtotal">30.000 đ</span>
+            </div>
+            <div class="bill-row" id="calc-surcharge-row" style="display: none;">
+              <span>Phụ phí dịch vụ (VIP / Trụ sạc EV):</span>
+              <span id="calc-surcharge">0 đ</span>
+            </div>
+            <div class="bill-row" style="color: #ea580c; font-weight: 600;">
+              <span>Thuế VAT (10% của Tạm tính):</span>
+              <span id="calc-vat">3.000 đ</span>
+            </div>
+            <div class="bill-row total">
+              <span>TỔNG THANH TOÁN (ĐÃ GỒM VAT):</span>
+              <span id="calc-total">33.000 đ</span>
+            </div>
+          </div>
+
+          <!-- Phương thức thanh toán -->
+          <div style="margin: 1rem 0;">
+            <label class="form-label">Phương thức thanh toán trực tuyến:</label>
+            <div style="display: flex; gap: 1rem; margin-top: 0.4rem;">
+              <label style="font-size: 0.85rem; display: flex; align-items: center; gap: 0.4rem; cursor: pointer;">
+                <input type="radio" name="payment_method" value="vnpay" checked>
+                <span>Cổng VNPAY (QR Pay)</span>
+              </label>
+              <label style="font-size: 0.85rem; display: flex; align-items: center; gap: 0.4rem; cursor: pointer;">
+                <input type="radio" name="payment_method" value="momo">
+                <span>Ví điện tử MoMo</span>
+              </label>
+              <label style="font-size: 0.85rem; display: flex; align-items: center; gap: 0.4rem; cursor: pointer;">
+                <input type="radio" name="payment_method" value="cash">
+                <span>Trả tại bãi xe</span>
+              </label>
+            </div>
+          </div>
+
+          <button type="submit" class="btn-primary">
+            <span>💳</span> Xác Nhận Đặt Chỗ & Xuất Vé
+          </button>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================== -->
+  <!-- MODAL CỔNG THANH TOÁN (PAYMENT GATEWAY)    -->
+  <!-- ========================================== -->
+  <div id="payment-modal" class="modal-overlay">
+    <div class="modal-card" style="max-width: 520px;">
+      <div class="modal-header">
+        <h4 style="display: flex; align-items: center; gap: 0.5rem; color: #fff;">
+          <span>💳</span> Cổng Thanh Toán Trực Tuyến
+        </h4>
+        <button class="modal-close-btn" onclick="closePaymentModal()">&times;</button>
+      </div>
+
+      <div class="modal-body">
+        <!-- Thông tin đơn hàng & Số tiền -->
+        <div style="background: var(--bg-card-hover, #f8fafc); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 1rem; margin-bottom: 1.25rem;">
+          <div style="display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 0.5rem;">
+            <div>
+              <div style="font-size: 0.78rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.5px;">Đơn đặt chỗ đỗ xe:</div>
+              <div id="pay-modal-order-desc" style="font-weight: 700; color: var(--text-main, #111c2d); font-size: 0.95rem; margin-top: 2px;">HV Ngân Hàng • Ô A-01 (Tầng G) • 2 giờ</div>
+            </div>
+            <div style="text-align: right;">
+              <div style="font-size: 0.75rem; color: #f59e0b; font-weight: 600;">Hết hạn sau:</div>
+              <div id="pay-countdown" style="font-size: 1.15rem; font-weight: 800; color: #f59e0b; font-family: monospace;">05:00</div>
+            </div>
+          </div>
+          <div style="display: flex; justify-content: space-between; align-items: baseline; border-top: 1px solid rgba(255, 255, 255, 0.08); padding-top: 0.6rem; margin-top: 0.5rem;">
+            <span style="font-size: 0.85rem; color: var(--text-muted);">Số tiền cần thanh toán:</span>
+            <span id="pay-modal-amount" style="font-size: 1.45rem; font-weight: 800; color: var(--primary, #1D2089);">30.000 đ</span>
+          </div>
+        </div>
+
+        <!-- Các tab phương thức thanh toán -->
+        <div class="pay-methods-tabs" style="margin-bottom: 1.25rem;">
+          <button type="button" class="pay-tab-btn active" id="tab-btn-vnpay" onclick="switchPayTab('vnpay')">
+            <span style="font-size: 1.4rem;">🏧</span>
+            <span style="font-weight: 600; font-size: 0.85rem;">VNPAY VietQR</span>
+          </button>
+          <button type="button" class="pay-tab-btn" id="tab-btn-momo" onclick="switchPayTab('momo')">
+            <span style="font-size: 1.4rem;">👛</span>
+            <span style="font-weight: 600; font-size: 0.85rem;">Ví MoMo</span>
+          </button>
+          <button type="button" class="pay-tab-btn" id="tab-btn-card" onclick="switchPayTab('card')">
+            <span style="font-size: 1.4rem;">💳</span>
+            <span style="font-weight: 600; font-size: 0.85rem;">Thẻ ATM / Visa</span>
+          </button>
+        </div>
+
+        <!-- PANE 1: VNPAY (VietQR) -->
+        <div id="pay-pane-vnpay" class="pay-pane active">
+          <div style="text-align: center; background: var(--bg-card-hover, #f8fafc); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 1rem;">
+            <div style="font-size: 0.82rem; color: var(--primary, #1D2089); font-weight: 700; margin-bottom: 0.5rem;">
+              QUÉT MÃ VIETQR BẰNG ỨNG DỤNG NGÂN HÀNG BẤT KỲ
+            </div>
+            <div style="background: #ffffff; padding: 0.75rem; border-radius: 8px; display: inline-block; margin-bottom: 0.75rem;">
+              <svg id="pay-vnpay-qr" width="180" height="180" style="display: block;"></svg>
+            </div>
+            <div style="font-size: 0.8rem; color: var(--text-main, #111c2d); line-height: 1.5; text-align: left; background: #eff6ff; border: 1px solid #bfdbfe; border-radius: 6px; padding: 0.65rem 0.85rem;">
+              <div>🏦 Ngân hàng: <b style="color: var(--primary, #1D2089);">Vietcombank (Hà Nội)</b></div>
+              <div>🔢 Số tài khoản: <b style="color: var(--primary, #1D2089);">1900 6868 99</b></div>
+              <div>👤 Người thụ hưởng: <b style="color: var(--primary, #1D2089);">SMART PARKING HANOI</b></div>
+              <div>📝 Nội dung chuyển khoản: <b id="pay-transfer-content" style="color: var(--accent, #ea580c); font-weight: 800;">SP-PAY-XXXXXX</b></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PANE 2: VÍ MOMO -->
+        <div id="pay-pane-momo" class="pay-pane" style="display: none;">
+          <div style="text-align: center; background: var(--bg-card-hover, #f8fafc); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 1rem;">
+            <div style="font-size: 0.82rem; color: #ec4899; font-weight: 600; margin-bottom: 0.5rem;">
+              MỞ VÍ MOMO VÀ QUÉT MÃ QR DƯỚI ĐÂY
+            </div>
+            <div style="background: #ffffff; padding: 0.75rem; border-radius: 8px; display: inline-block; margin-bottom: 0.75rem;">
+              <svg id="pay-momo-qr" width="180" height="180" style="display: block;"></svg>
+            </div>
+            <div style="font-size: 0.8rem; color: var(--text-main, #111c2d); line-height: 1.5; text-align: left; background: #fdf2f8; border: 1px solid #fbcfe8; border-radius: 6px; padding: 0.65rem 0.85rem;">
+              <div>👛 Ví điện tử: <b style="color: #be185d;">MoMo Merchant Auto-Pay</b></div>
+              <div>👤 Người nhận: <b style="color: #be185d;">SmartParking Platform Co.</b></div>
+              <div>⚡ Tự động khớp lệnh tức thì sau khi chuyển tiền thành công.</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PANE 3: THẺ ATM / VISA / MASTERCARD -->
+        <div id="pay-pane-card" class="pay-pane" style="display: none;">
+          <div style="background: var(--bg-card-hover, #f8fafc); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 1rem;">
+            <div class="form-group" style="margin-bottom: 0.75rem;">
+              <label class="form-label">Số thẻ ngân hàng</label>
+              <input type="text" class="form-input" placeholder="9704 xxxx xxxx xxxx" value="9704 1988 8888 6666">
+            </div>
+            <div class="form-group" style="margin-bottom: 0.75rem;">
+              <label class="form-label">Tên in trên thẻ (không dấu)</label>
+              <input type="text" class="form-input" placeholder="NGUYEN VAN A" value="NGUYEN VAN AN">
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label class="form-label">Ngày hết hạn</label>
+                <input type="text" class="form-input" placeholder="MM/YY" value="08/28">
+              </div>
+              <div class="form-group">
+                <label class="form-label">Mã CVV/CVC</label>
+                <input type="text" class="form-input" placeholder="***" value="888" maxlength="4" style="-webkit-text-security: disc;">
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Trạng thái chờ xử lý (Spinner) -->
+        <div id="pay-processing-state" style="display: none; text-align: center; padding: 1.5rem 0;">
+          <div class="spinner" style="width: 44px; height: 44px; border: 4px solid rgba(56, 189, 248, 0.2); border-top-color: #38bdf8; border-radius: 50%; animation: spin 0.8s linear infinite; margin: 0 auto 0.85rem;"></div>
+          <div style="color: #38bdf8; font-weight: 700; font-size: 1rem;">Đang xác thực giao dịch qua cổng thanh toán...</div>
+          <div style="font-size: 0.8rem; color: #94a3b8; margin-top: 4px;">Vui lòng giữ nguyên màn hình, không tải lại trang.</div>
+        </div>
+
+        <!-- Nút hành động -->
+        <div id="pay-action-buttons" style="display: flex; gap: 0.75rem; margin-top: 1.25rem;">
+          <button type="button" class="btn-primary" onclick="backToBookingModal()" style="flex: 1; background: #334155;">
+            ⬅️ Đổi Ô Đỗ
+          </button>
+          <button type="button" class="btn-primary" onclick="executePaymentSimulation()" style="flex: 2; background: linear-gradient(135deg, #10b981, #059669); font-weight: 700;">
+            ✅ Tôi Đã Chuyển Tiền / Hoàn Tất
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================== -->
+  <!-- MODAL VÉ ĐIỆN TỬ (E-TICKET & QR CODE)     -->
+  <!-- ========================================== -->
+  <div id="ticket-modal" class="modal-overlay">
+    <div class="modal-card" style="max-width: 440px;">
+      <div class="modal-body" style="padding: 1rem;">
+        <div class="ticket-wrapper">
+          <div class="ticket-header">
+            <div class="ticket-logo">🅿️ SMART PARKING PASS</div>
+            <div id="ticket-status-pill" class="ticket-status-pill">ĐÃ THANH TOÁN</div>
+          </div>
+
+          <!-- DÒNG THÔNG BÁO ĐỐI CHIẾU THANH TOÁN TẠI BÃI CHO BẢO VỆ -->
+          <div id="ticket-payment-notice" style="display: none; background: #fffbeb; border: 1.5px dashed #f59e0b; border-radius: 8px; padding: 0.75rem 0.9rem; margin-bottom: 1.1rem; font-size: 0.85rem; color: #92400e; text-align: center; line-height: 1.45;">
+            💵 <b>THANH TOÁN TẠI BÃI:</b> Quý khách vui lòng thanh toán số tiền <b id="ticket-cash-amount" style="color: #b45309; font-size: 1.05rem; font-weight: 800;">30.000 VNĐ</b> cho bảo vệ tại barrier khi vào bãi để đối chiếu.
+          </div>
+
+          <div class="ticket-grid">
+            <div>
+              <div class="t-label">MÃ VÉ ĐIỆN TỬ</div>
+              <div class="t-val" id="ticket-code" style="color: #1D2089;">SP-20261022-XXXX</div>
+            </div>
+            <div>
+              <div class="t-label">VỊ TRÍ Ô ĐỖ</div>
+              <div class="t-val" id="ticket-slot" style="color: #059669; font-size: 1.05rem;">A-01 (Tầng G)</div>
+            </div>
+            <div>
+              <div class="t-label">BIỂN SỐ XE</div>
+              <div class="t-val" id="ticket-plate">30A-999.88</div>
+            </div>
+            <div>
+              <div class="t-label">BÃI ĐỖ XE</div>
+              <div class="t-val" id="ticket-lot" style="font-size: 0.85rem;">HV Ngân Hàng</div>
+            </div>
+            <div>
+              <div class="t-label">THỜI GIAN VÀO DỰ KIẾN</div>
+              <div class="t-val" id="ticket-time" style="font-size: 0.85rem;">2026-10-22 20:45</div>
+            </div>
+            <div>
+              <div class="t-label">THUẾ VAT (10%)</div>
+              <div class="t-val" id="ticket-vat" style="color: #ea580c; font-size: 0.95rem; font-weight: 700;">3.000 VNĐ</div>
+            </div>
+            <div style="grid-column: span 2;">
+              <div class="t-label" id="ticket-amount-label">TỔNG TIỀN THANH TOÁN (ĐÃ GỒM 10% VAT)</div>
+              <div class="t-val" id="ticket-amount" style="color: #1D2089; font-size: 1.15rem; font-weight: 800;">33.000 VNĐ</div>
+            </div>
+          </div>
+
+          <div class="ticket-qr-section">
+            <div style="font-size: 0.75rem; color: #64748b; margin-bottom: 4px;">
+              QUÉT MÃ QR NÀY TẠI BARRIER ĐỂ VÀO BÃI TỰ ĐỘNG
+            </div>
+            <canvas id="ticket-canvas"></canvas>
+            <div style="font-size: 0.7rem; color: #94a3b8; margin-top: 4px;">
+              Mã bảo mật: SHA256-Encrypted • Có hiệu lực trong ngày
+            </div>
+          </div>
+        </div>
+
+        <div class="ticket-actions-row" style="margin-top: 1rem; display: flex; gap: 0.5rem;">
+          <button class="btn-primary" onclick="window.print()" style="flex: 1; background: var(--primary, #1D2089); font-weight: 700;">
+            🖨️ In Vé / Hóa Đơn
+          </button>
+          <button class="btn-primary" onclick="closeTicketModal()" style="flex: 1; background: #64748b;">
+            Đóng Lại
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- TOAST NOTIFICATIONS -->
+  <div id="toast-container"></div>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 <b>SmartParking.vn</b> — Nền tảng Đặt chỗ Đỗ xe Thông minh & Điều phối Giao thông Đô thị Hà Nội.</p>
+    <p style="margin-top: 4px; font-size: 0.75rem; color: #64748b;">Hỗ trợ khách hàng 24/7 • Hotline: 1900 6868 • Email: contact@smartparking.vn</p>
+  </footer>
+
+  <script src="js/app.js?v=48"></script>
+</body>
+</html>
