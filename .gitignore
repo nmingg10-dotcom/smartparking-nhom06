@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.admin_owner_key
+LINK_QUAN_TRI_RIENG.txt
+cloudflared.exe
+*.log
+.DS_Store
+Thumbs.db

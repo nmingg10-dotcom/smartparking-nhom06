@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: smart-parking-hanoi
+    env: python
+    buildCommand: ""
+    startCommand: "python -u app.py"
+    plan: free

@@ -1,0 +1,2135 @@
+[
+  {
+    "id": "hoc_vien_ngan_hang",
+    "name": "Bãi đỗ xe Nội khu Học viện Ngân hàng (HVNH)",
+    "dest_name": "Học viện Ngân hàng (HVNH)",
+    "ward": "Phường Quang Trung",
+    "category": "campus_lot",
+    "category_label": "🎓 Nhà xe Đại học & Học viện",
+    "address": "Số 12 Chùa Bộc, P. Quang Trung",
+    "lat": 21.0076,
+    "lng": 105.8286,
+    "hourly_rate": 15000,
+    "floors": [
+      "Khu A - Giảng đường",
+      "Khu B - Hội trường lớn"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/hoc_vien_ngan_hang.jpg"
+  },
+  {
+    "id": "dh_thuy_loi",
+    "name": "Nhà xe & Bãi đỗ xe Đại học Thủy lợi",
+    "dest_name": "Trường Đại học Thủy lợi (TLU)",
+    "ward": "Phường Quang Trung",
+    "category": "campus_lot",
+    "category_label": "🎓 Nhà xe Đại học & Học viện",
+    "address": "Số 175 Tây Sơn, P. Quang Trung",
+    "lat": 21.0072,
+    "lng": 105.8248,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Giảng đường T45",
+      "Bãi đỗ Khu Hội trường"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/dh_thuy_loi.jpg"
+  },
+  {
+    "id": "dh_cong_doan",
+    "name": "Nhà xe & Bãi đỗ xe Đại học Công Đoàn",
+    "dest_name": "Trường Đại học Công Đoàn",
+    "ward": "Phường Quang Trung",
+    "category": "campus_lot",
+    "category_label": "🎓 Nhà xe Đại học & Học viện",
+    "address": "Số 169 Tây Sơn, P. Quang Trung",
+    "lat": 21.0092,
+    "lng": 105.8246,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Giảng đường A",
+      "Bãi đỗ Khu Hiệu bộ"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/dh_cong_doan.jpg"
+  },
+  {
+    "id": "mipec_tower_tay_son",
+    "name": "Tầng hầm Tổ hợp Mipec Tower Tây Sơn (Hầm B1–B2)",
+    "dest_name": "TTTM & Tổ hợp Mipec Tower Tây Sơn",
+    "ward": "Phường Quang Trung",
+    "category": "mall_basement",
+    "category_label": "🛍️ Tầng hầm TTTM & Tổ hợp mua sắm",
+    "address": "Số 229 Tây Sơn, P. Quang Trung",
+    "lat": 21.0088,
+    "lng": 105.8252,
+    "hourly_rate": 25000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/mipec_tower_tay_son.jpg"
+  },
+  {
+    "id": "bv_dong_da",
+    "name": "Nhà xe & Bãi đỗ xe Bệnh viện Đa khoa Đống Đa",
+    "dest_name": "Bệnh viện Đa khoa Đống Đa",
+    "ward": "Phường Quang Trung",
+    "category": "hospital_lot",
+    "category_label": "🏥 Nhà xe Bệnh viện & Cơ sở y tế",
+    "address": "Ngõ 180 Nguyễn Lương Bằng, P. Quang Trung",
+    "lat": 21.015,
+    "lng": 105.827,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Khu Khám bệnh",
+      "Bãi đỗ Cổng Nguyễn Lương Bằng"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/hospital_benh_vien_da_khoa_dong_da.png"
+  },
+  {
+    "id": "dh_bach_khoa",
+    "name": "Nhà xe Trung tâm Đại học Bách Khoa Hà Nội",
+    "dest_name": "Đại học Bách Khoa Hà Nội (HUST)",
+    "ward": "Phường Bách Khoa",
+    "category": "campus_lot",
+    "category_label": "🎓 Nhà xe Đại học & Học viện",
+    "address": "Số 01 Đại Cồ Việt, P. Bách Khoa",
+    "lat": 21.0054,
+    "lng": 105.8433,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Cổng Đại Cồ Việt",
+      "Bãi đỗ Khu Tạ Quang Bửu",
+      "Bãi đỗ Sân vận động BK"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/bach_khoa.jpg"
+  },
+  {
+    "id": "dh_xay_dung",
+    "name": "Nhà xe & Bãi đỗ xe Đại học Xây dựng Hà Nội",
+    "dest_name": "Trường Đại học Xây dựng Hà Nội (HUCE)",
+    "ward": "Phường Bách Khoa",
+    "category": "campus_lot",
+    "category_label": "🎓 Nhà xe Đại học & Học viện",
+    "address": "Số 55 Giải Phóng, P. Bách Khoa",
+    "lat": 21.0035,
+    "lng": 105.8415,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Khu Giảng đường H1",
+      "Bãi đỗ Cổng Giải Phóng"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/dh_xay_dung.jpg"
+  },
+  {
+    "id": "dh_kinh_te_quoc_dan",
+    "name": "Tầng hầm Tòa nhà Trung tâm A2 ĐH Kinh tế Quốc dân",
+    "dest_name": "Đại học Kinh tế Quốc dân (NEU)",
+    "ward": "Phường Bách Khoa",
+    "category": "campus_lot",
+    "category_label": "🎓 Nhà xe Đại học & Học viện",
+    "address": "Số 207 Giải Phóng, P. Bách Khoa",
+    "lat": 21.0002,
+    "lng": 105.8425,
+    "hourly_rate": 15000,
+    "floors": [
+      "Hầm B1 - Tòa A2",
+      "Hầm B2 - Tòa A2",
+      "Bãi đỗ Cổng Trần Đại Nghĩa"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/kinh_te_quoc_dan.jpg"
+  },
+  {
+    "id": "cong_vien_thong_nhat",
+    "name": "Bãi đỗ xe Tập trung Công viên Thống Nhất (Cổng Đại Cồ Việt)",
+    "dest_name": "Công viên Thống Nhất",
+    "ward": "Phường Bách Khoa",
+    "category": "tourism_lot",
+    "category_label": "🏛️ Bãi đỗ xe Công cộng & Khu sự kiện",
+    "address": "Đường Đại Cồ Việt, P. Bách Khoa",
+    "lat": 21.0085,
+    "lng": 105.8442,
+    "hourly_rate": 20000,
+    "floors": [
+      "Bãi đỗ Khu A (Cổng chính)",
+      "Bãi đỗ Khu B (Sự kiện)"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/cong_vien_thong_nhat.jpg"
+  },
+  {
+    "id": "hoc_vien_ngoai_giao",
+    "name": "Bãi đỗ xe Nội khu Học viện Ngoại giao",
+    "dest_name": "Học viện Ngoại giao (DAV)",
+    "ward": "Phường Láng Thượng",
+    "category": "campus_lot",
+    "category_label": "🎓 Nhà xe Đại học & Học viện",
+    "address": "Số 69 Chùa Láng, P. Láng Thượng",
+    "lat": 21.0218,
+    "lng": 105.8048,
+    "hourly_rate": 15000,
+    "floors": [
+      "Khu đỗ xe Giảng đường chính",
+      "Bãi đỗ Hội trường Quốc tế"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/hoc_vien_ngoai_giao.jpg"
+  },
+  {
+    "id": "dh_ngoai_thuong",
+    "name": "Nhà xe & Bãi đỗ xe Đại học Ngoại thương",
+    "dest_name": "Trường Đại học Ngoại thương (FTU)",
+    "ward": "Phường Láng Thượng",
+    "category": "campus_lot",
+    "category_label": "🎓 Nhà xe Đại học & Học viện",
+    "address": "Số 91 Chùa Láng, P. Láng Thượng",
+    "lat": 21.0232,
+    "lng": 105.8025,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Giảng đường A",
+      "Bãi đỗ Khu Nhà G"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/ngoai_thuong.jpg"
+  },
+  {
+    "id": "dh_luat_ha_noi",
+    "name": "Tầng hầm & Nhà xe Đại học Luật Hà Nội",
+    "dest_name": "Trường Đại học Luật Hà Nội (HLU)",
+    "ward": "Phường Láng Thượng",
+    "category": "campus_lot",
+    "category_label": "🎓 Nhà xe Đại học & Học viện",
+    "address": "Số 87 Nguyễn Chí Thanh, P. Láng Thượng",
+    "lat": 21.0205,
+    "lng": 105.807,
+    "hourly_rate": 15000,
+    "floors": [
+      "Hầm B1 - Tòa A",
+      "Bãi đỗ Khu Giảng đường B"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/dh_luat.jpg"
+  },
+  {
+    "id": "hv_hanh_chinh_napa",
+    "name": "Nhà xe & Bãi đỗ xe Học viện Hành chính Quốc gia",
+    "dest_name": "Học viện Hành chính Quốc gia (NAPA)",
+    "ward": "Phường Láng Thượng",
+    "category": "campus_lot",
+    "category_label": "🎓 Nhà xe Đại học & Học viện",
+    "address": "Số 77 Nguyễn Chí Thanh, P. Láng Thượng",
+    "lat": 21.021,
+    "lng": 105.808,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Khu Giảng đường",
+      "Bãi đỗ Khu Hội trường"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/school_hoc_vien_hanh_chinh_quoc_gia_napa.jpg"
+  },
+  {
+    "id": "dh_giao_thong_utc",
+    "name": "Bãi đỗ xe Nội khu Đại học Giao thông Vận tải",
+    "dest_name": "Trường Đại học Giao thông Vận tải (UTC)",
+    "ward": "Phường Láng Thượng",
+    "category": "campus_lot",
+    "category_label": "🎓 Nhà xe Đại học & Học viện",
+    "address": "Số 03 Cầu Giấy, P. Láng Thượng",
+    "lat": 21.0285,
+    "lng": 105.802,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Khu A1–A2",
+      "Bãi đỗ Cổng Cầu Giấy"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/dh_gtvt.jpg"
+  },
+  {
+    "id": "bv_nhi_tw",
+    "name": "Nhà xe Nhiều tầng Bệnh viện Nhi Trung ương",
+    "dest_name": "Bệnh viện Nhi Trung ương",
+    "ward": "Phường Láng Thượng",
+    "category": "hospital_lot",
+    "category_label": "🏥 Nhà xe Bệnh viện & Cơ sở y tế",
+    "address": "Số 18/879 La Thành, P. Láng Thượng",
+    "lat": 21.0245,
+    "lng": 105.8078,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Tầng 1",
+      "Nhà xe Tầng 2",
+      "Bãi đỗ Khu Khám Quốc tế"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/benh_vien_nhi.jpg"
+  },
+  {
+    "id": "bv_phu_san_hn",
+    "name": "Nhà xe & Bãi đỗ xe Bệnh viện Phụ sản Hà Nội",
+    "dest_name": "Bệnh viện Phụ sản Hà Nội",
+    "ward": "Phường Láng Thượng",
+    "category": "hospital_lot",
+    "category_label": "🏥 Nhà xe Bệnh viện & Cơ sở y tế",
+    "address": "Số 929 La Thành, P. Láng Thượng",
+    "lat": 21.026,
+    "lng": 105.809,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Khu Khám A",
+      "Bãi đỗ Khu Điều trị B"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/benh_vien_phu_san_hn.jpg"
+  },
+  {
+    "id": "vincom_nguyen_chi_thanh",
+    "name": "Tầng hầm TTTM Vincom Nguyễn Chí Thanh (Hầm B2–B4)",
+    "dest_name": "TTTM Vincom Center Nguyễn Chí Thanh",
+    "ward": "Phường Láng Thượng",
+    "category": "mall_basement",
+    "category_label": "🛍️ Tầng hầm TTTM & Tổ hợp mua sắm",
+    "address": "Số 54A Nguyễn Chí Thanh, P. Láng Thượng",
+    "lat": 21.0215,
+    "lng": 105.8095,
+    "hourly_rate": 25000,
+    "floors": [
+      "Hầm B2",
+      "Hầm B3",
+      "Hầm B4"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/vincom_nguyen_chi_thanh.jpg"
+  },
+  {
+    "id": "agribank_hq_lang_ha",
+    "name": "Tầng hầm Trụ sở Ngân hàng Agribank Láng Hạ (Hầm B1–B2)",
+    "dest_name": "Trụ sở Ngân hàng Agribank (Agribank Tower)",
+    "ward": "Phường Láng Thượng",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 02 Láng Hạ (Trục Láng Hạ - Đống Đa), P. Láng Thượng",
+    "lat": 21.0185,
+    "lng": 105.819,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/trung_uong_agribank.jpg"
+  },
+  {
+    "id": "vpbank_tower_lang_ha",
+    "name": "Tầng hầm Tòa tháp VPBank Tower 89 Láng Hạ (Hầm B1–B3)",
+    "dest_name": "Trụ sở Ngân hàng VPBank (VPBank Tower)",
+    "ward": "Phường Láng Thượng",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 89 Láng Hạ, P. Láng Thượng",
+    "lat": 21.0155,
+    "lng": 105.8145,
+    "hourly_rate": 25000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/ngan_hang_vpbank_vpbank_tower.jpg"
+  },
+  {
+    "id": "vnpt_petrovietnam_lang_ha",
+    "name": "Tầng hầm Tòa tháp Tập đoàn VNPT Huỳnh Thúc Kháng (Hầm B1–B2)",
+    "dest_name": "Trụ sở Tập đoàn VNPT (VNPT Tower)",
+    "ward": "Phường Láng Thượng",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 57 Huỳnh Thúc Kháng, P. Láng Thượng",
+    "lat": 21.019,
+    "lng": 105.8115,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/buu_chinh_vnpt_vnpt_tower.jpg"
+  },
+  {
+    "id": "dh_quoc_gia_hn",
+    "name": "Nhà xe & Bãi đỗ xe Đại học Quốc gia Hà Nội",
+    "dest_name": "Đại học Quốc gia Hà Nội (VNU)",
+    "ward": "Phường Dịch Vọng Hậu",
+    "category": "campus_lot",
+    "category_label": "🎓 Nhà xe Đại học & Học viện",
+    "address": "Số 144 Xuân Thủy, P. Dịch Vọng Hậu",
+    "lat": 21.0368,
+    "lng": 105.7815,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Khu E - ĐHQGHN",
+      "Bãi đỗ Khu Điều hành"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/dh_quoc_gia.jpg"
+  },
+  {
+    "id": "dh_su_pham_hn",
+    "name": "Bãi đỗ xe Nội khu Đại học Sư phạm Hà Nội",
+    "dest_name": "Trường Đại học Sư phạm Hà Nội (HNUE)",
+    "ward": "Phường Dịch Vọng Hậu",
+    "category": "campus_lot",
+    "category_label": "🎓 Nhà xe Đại học & Học viện",
+    "address": "Số 136 Xuân Thủy, P. Dịch Vọng Hậu",
+    "lat": 21.0372,
+    "lng": 105.7832,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Khu Giảng đường C",
+      "Bãi đỗ Khu Hiệu bộ"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/dh_su_pham.jpg"
+  },
+  {
+    "id": "hv_bao_chi_ajc",
+    "name": "Nhà xe & Bãi đỗ xe Học viện Báo chí và Tuyên truyền",
+    "dest_name": "Học viện Báo chí và Tuyên truyền (AJC)",
+    "ward": "Phường Dịch Vọng Hậu",
+    "category": "campus_lot",
+    "category_label": "🎓 Nhà xe Đại học & Học viện",
+    "address": "Số 36 Xuân Thủy, P. Dịch Vọng Hậu",
+    "lat": 21.0365,
+    "lng": 105.787,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Giảng đường B",
+      "Bãi đỗ Hội trường lớn"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/school_hoc_vien_bao_chi_va_tuyen_truyen_aj.jpg"
+  },
+  {
+    "id": "iph_xuan_thuy",
+    "name": "Tầng hầm Tổ hợp Indochina Plaza Hanoi - IPH (Hầm B1–B2)",
+    "dest_name": "TTTM & Tổ hợp Indochina Plaza Hanoi (IPH)",
+    "ward": "Phường Dịch Vọng Hậu",
+    "category": "mall_basement",
+    "category_label": "🛍️ Tầng hầm TTTM & Tổ hợp mua sắm",
+    "address": "Số 241 Xuân Thủy, P. Dịch Vọng Hậu",
+    "lat": 21.0365,
+    "lng": 105.7825,
+    "hourly_rate": 25000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/indochina_plaza_hanoi_iph_office.jpg"
+  },
+  {
+    "id": "discovery_complex_cau_giay",
+    "name": "Tầng hầm Tổ hợp Discovery Complex 302 Cầu Giấy (Hầm B1–B4)",
+    "dest_name": "TTTM & Tháp Đôi Discovery Complex Cầu Giấy",
+    "ward": "Phường Dịch Vọng Hậu",
+    "category": "mall_basement",
+    "category_label": "🛍️ Tầng hầm TTTM & Tổ hợp mua sắm",
+    "address": "Số 302 Cầu Giấy, P. Dịch Vọng Hậu",
+    "lat": 21.0355,
+    "lng": 105.7942,
+    "hourly_rate": 25000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/discovery_complex.jpg"
+  },
+  {
+    "id": "fpt_tower_cau_giay",
+    "name": "Tầng hầm Tổ hợp FPT Tower Cầu Giấy (Hầm B1–B2)",
+    "dest_name": "Trụ sở Tập đoàn FPT (FPT Tower)",
+    "ward": "Phường Dịch Vọng Hậu",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 10 Phạm Văn Bạch, P. Dịch Vọng Hậu",
+    "lat": 21.0278,
+    "lng": 105.7885,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/fpt_fpt_tower.jpg"
+  },
+  {
+    "id": "viettel_group_hq",
+    "name": "Tầng hầm Trụ sở Tập đoàn Viettel Cầu Giấy (Hầm B1–B3)",
+    "dest_name": "Trụ sở Tập đoàn Viettel (Viettel Group Tower)",
+    "ward": "Phường Dịch Vọng Hậu",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Lô D26 Khu đô thị mới Cầu Giấy, P. Dịch Vọng Hậu",
+    "lat": 21.0265,
+    "lng": 105.7862,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/viettel_viettel_group.jpg"
+  },
+  {
+    "id": "cmc_tower_duy_tan",
+    "name": "Tầng hầm Cao ốc CMC Tower Duy Tân (Hầm B1–B2)",
+    "dest_name": "Trụ sở Tập đoàn CMC (CMC Tower Duy Tân)",
+    "ward": "Phường Dịch Vọng Hậu",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 11 Duy Tân, P. Dịch Vọng Hậu",
+    "lat": 21.0325,
+    "lng": 105.7845,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/cmc_cmc_tower.jpg"
+  },
+  {
+    "id": "mobifone_pvi_cau_giay",
+    "name": "Tầng hầm Trụ sở Tổng Công ty MobiFone Phạm Văn Bạch (Hầm B1–B2)",
+    "dest_name": "Trụ sở Tổng Công ty Viễn thông MobiFone",
+    "ward": "Phường Dịch Vọng Hậu",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 01 Phạm Văn Bạch, P. Dịch Vọng Hậu",
+    "lat": 21.0258,
+    "lng": 105.7878,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/tong_cong_ty_mobifone.jpg"
+  },
+  {
+    "id": "bv_viet_duc",
+    "name": "Nhà xe & Bãi đỗ xe Bệnh viện Hữu nghị Việt Đức",
+    "dest_name": "Bệnh viện Hữu nghị Việt Đức",
+    "ward": "Phường Hàng Bông",
+    "category": "hospital_lot",
+    "category_label": "🏥 Nhà xe Bệnh viện & Cơ sở y tế",
+    "address": "Số 40 Tràng Thi, P. Hàng Bông",
+    "lat": 21.0282,
+    "lng": 105.8475,
+    "hourly_rate": 25000,
+    "floors": [
+      "Khu đỗ xe Cổng Tràng Thi",
+      "Khu đỗ xe Nhà Kỹ thuật cao"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/viet_duc.jpg"
+  },
+  {
+    "id": "bv_phu_san_tw",
+    "name": "Nhà xe Bệnh viện Phụ sản Trung ương",
+    "dest_name": "Bệnh viện Phụ sản Trung ương",
+    "ward": "Phường Hàng Bông",
+    "category": "hospital_lot",
+    "category_label": "🏥 Nhà xe Bệnh viện & Cơ sở y tế",
+    "address": "Số 43 Tràng Thi, P. Hàng Bông",
+    "lat": 21.028,
+    "lng": 105.8482,
+    "hourly_rate": 25000,
+    "floors": [
+      "Nhà xe Khu Khám bệnh",
+      "Bãi đỗ Cổng Hai Bà Trưng"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/benh_vien_phu_san_tw.jpg"
+  },
+  {
+    "id": "bv_k_quan_su",
+    "name": "Tầng hầm & Bãi đỗ xe Bệnh viện K Quán Sứ",
+    "dest_name": "Bệnh viện K Trung ương (Cơ sở Quán Sứ)",
+    "ward": "Phường Hàng Bông",
+    "category": "hospital_lot",
+    "category_label": "🏥 Nhà xe Bệnh viện & Cơ sở y tế",
+    "address": "Số 43 Quán Sứ, P. Hàng Bông",
+    "lat": 21.0274,
+    "lng": 105.846,
+    "hourly_rate": 25000,
+    "floors": [
+      "Hầm B1 - Tòa Khám mới",
+      "Bãi đỗ Cổng Quán Sứ"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/benh_vien_k.jpg"
+  },
+  {
+    "id": "ga_ha_noi",
+    "name": "Bãi đỗ xe Tập trung Ga Hà Nội (Lê Duẩn - Cửa Nam)",
+    "dest_name": "Ga Hà Nội",
+    "ward": "Phường Hàng Bông",
+    "category": "tourism_lot",
+    "category_label": "🏛️ Bãi đỗ xe Công cộng & Khu sự kiện",
+    "address": "Số 120 Lê Duẩn, P. Hàng Bông",
+    "lat": 21.0248,
+    "lng": 105.8416,
+    "hourly_rate": 25000,
+    "floors": [
+      "Bãi đỗ Quảng trường Ga A",
+      "Bãi đỗ Hành khách Ga B"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/ga_ha_noi.jpg"
+  },
+  {
+    "id": "trang_tien_plaza",
+    "name": "Tầng hầm TTTM Tràng Tiền Plaza (Hầm B1–B2)",
+    "dest_name": "TTTM Tràng Tiền Plaza",
+    "ward": "Phường Tràng Tiền",
+    "category": "mall_basement",
+    "category_label": "🛍️ Tầng hầm TTTM & Tổ hợp mua sắm",
+    "address": "Số 24 Hai Bà Trưng, P. Tràng Tiền",
+    "lat": 21.0255,
+    "lng": 105.8535,
+    "hourly_rate": 35000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/trang_tien_plaza.jpg"
+  },
+  {
+    "id": "nha_hat_lon_hn",
+    "name": "Bãi đỗ xe Quảng trường Nhà Hát Lớn Hà Nội",
+    "dest_name": "Nhà Hát Lớn Hà Nội",
+    "ward": "Phường Tràng Tiền",
+    "category": "tourism_lot",
+    "category_label": "🏛️ Bãi đỗ xe Công cộng & Khu sự kiện",
+    "address": "Số 01 Tràng Tiền, P. Tràng Tiền",
+    "lat": 21.0245,
+    "lng": 105.8575,
+    "hourly_rate": 30000,
+    "floors": [
+      "Khu đỗ xe Quảng trường",
+      "Khu đỗ xe Phố Cổ Tân"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/nha_hat_lon.jpg"
+  },
+  {
+    "id": "dh_duoc_ha_noi",
+    "name": "Bãi đỗ xe Nội khu Đại học Dược Hà Nội",
+    "dest_name": "Trường Đại học Dược Hà Nội (HUP)",
+    "ward": "Phường Tràng Tiền",
+    "category": "campus_lot",
+    "category_label": "🎓 Nhà xe Đại học & Học viện",
+    "address": "Số 13–15 Lê Thánh Tông, P. Tràng Tiền",
+    "lat": 21.0222,
+    "lng": 105.8582,
+    "hourly_rate": 20000,
+    "floors": [
+      "Khu đỗ xe Giảng đường chính",
+      "Bãi đỗ Cổng Lê Thánh Tông"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/school_dai_hoc_duoc_ha_noi.jpg"
+  },
+  {
+    "id": "bv_quan_y_108",
+    "name": "Tầng hầm & Nhà xe Bệnh viện Trung ương Quân đội 108",
+    "dest_name": "Bệnh viện Trung ương Quân đội 108",
+    "ward": "Phường Tràng Tiền",
+    "category": "hospital_lot",
+    "category_label": "🏥 Nhà xe Bệnh viện & Cơ sở y tế",
+    "address": "Số 01 Trần Hưng Đạo, P. Tràng Tiền",
+    "lat": 21.0192,
+    "lng": 105.8602,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1 - Cụm Tòa nhà Trung tâm",
+      "Hầm B2 - Cụm Tòa nhà Trung tâm",
+      "Bãi đỗ Cổng Trần Hưng Đạo"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/benh_vien_108.jpg"
+  },
+  {
+    "id": "vietcombank_tower",
+    "name": "Tầng hầm Cao ốc Vietcombank Tower (Hầm B1–B3)",
+    "dest_name": "Trụ sở Ngân hàng Vietcombank (VCB Tower)",
+    "ward": "Phường Tràng Tiền",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 198 Trần Quang Khải, P. Tràng Tiền",
+    "lat": 21.0265,
+    "lng": 105.857,
+    "hourly_rate": 30000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/ngan_hang_vietcombank_vcb_tower.jpg"
+  },
+  {
+    "id": "bidv_tower",
+    "name": "Tầng hầm Cao ốc BIDV Tower Trần Quang Khải (Hầm B1–B2)",
+    "dest_name": "Trụ sở Ngân hàng BIDV (BIDV Tower)",
+    "ward": "Phường Tràng Tiền",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 194 Trần Quang Khải, P. Tràng Tiền",
+    "lat": 21.0258,
+    "lng": 105.8574,
+    "hourly_rate": 30000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/ngan_hang_bidv_bidv_tower.jpg"
+  },
+  {
+    "id": "cornerstone_building",
+    "name": "Tầng hầm Cao ốc CornerStone Phan Chu Trinh (Hầm B1–B3)",
+    "dest_name": "Cao ốc Hạng A CornerStone Building",
+    "ward": "Phường Tràng Tiền",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 16 Phan Chu Trinh, P. Tràng Tiền",
+    "lat": 21.0235,
+    "lng": 105.8552,
+    "hourly_rate": 30000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/cornerstone_building_phan_chu_trinh.jpg"
+  },
+  {
+    "id": "bao_viet_tower",
+    "name": "Tầng hầm Tòa nhà Tập đoàn Bảo Việt Lê Thái Tổ (Hầm B1–B2)",
+    "dest_name": "Trụ sở Tập đoàn Bảo Việt (Bảo Việt Tower)",
+    "ward": "Phường Hàng Trống",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 08 Lê Thái Tổ, P. Hàng Trống",
+    "lat": 21.031,
+    "lng": 105.8505,
+    "hourly_rate": 30000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/bao_viet_bao_viet_tower.jpg"
+  },
+  {
+    "id": "techcombank_hq_quang_trung",
+    "name": "Tầng hầm Trụ sở Techcombank Quang Trung (Hầm B1–B3)",
+    "dest_name": "Trụ sở Ngân hàng Techcombank (Techcombank Tower)",
+    "ward": "Phường Hàng Trống",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 06 Quang Trung, P. Hàng Trống",
+    "lat": 21.0245,
+    "lng": 105.8495,
+    "hourly_rate": 30000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/ngan_hang_techcombank_quang_trung.jpg"
+  },
+  {
+    "id": "vietinbank_hq_thd",
+    "name": "Tầng hầm Trụ sở Ngân hàng VietinBank Trần Hưng Đạo (Hầm B1–B2)",
+    "dest_name": "Trụ sở Ngân hàng VietinBank",
+    "ward": "Phường Hàng Trống",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 108 Trần Hưng Đạo, P. Hàng Trống",
+    "lat": 21.0238,
+    "lng": 105.8435,
+    "hourly_rate": 25000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/ngan_hang_vietinbank_tran_hung.jpg"
+  },
+  {
+    "id": "shb_tower_thd",
+    "name": "Tầng hầm Tòa nhà Ngân hàng SHB Trần Hưng Đạo (Hầm B1–B2)",
+    "dest_name": "Trụ sở Ngân hàng SHB (SHB Tower)",
+    "ward": "Phường Hàng Trống",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 77 Trần Hưng Đạo, P. Hàng Trống",
+    "lat": 21.0226,
+    "lng": 105.8478,
+    "hourly_rate": 25000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/ngan_hang_shb_shb_tower.jpg"
+  },
+  {
+    "id": "nha_tho_lon_hn",
+    "name": "Bãi đỗ xe Tập trung Khu vực Nhà Thờ Lớn - Nhà Chung",
+    "dest_name": "Nhà Thờ Lớn Hà Nội",
+    "ward": "Phường Hàng Trống",
+    "category": "tourism_lot",
+    "category_label": "🏛️ Bãi đỗ xe Công cộng & Khu sự kiện",
+    "address": "Số 40 Nhà Chung, P. Hàng Trống",
+    "lat": 21.0288,
+    "lng": 105.8495,
+    "hourly_rate": 30000,
+    "floors": [
+      "Bãi đỗ Khu A - Nhà Chung",
+      "Bãi đỗ Khu B - Quang Trung"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/nha_tho_lon.jpg"
+  },
+  {
+    "id": "doji_tower",
+    "name": "Tầng hầm Tòa tháp DOJI Tower Lê Duẩn (Hầm B1–B3)",
+    "dest_name": "Tòa tháp Tập đoàn Đá quý DOJI Tower",
+    "ward": "Phường Điện Biên",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 05 Lê Duẩn, P. Điện Biên",
+    "lat": 21.0305,
+    "lng": 105.841,
+    "hourly_rate": 25000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/doji_tower.jpg"
+  },
+  {
+    "id": "bv_xanh_pon",
+    "name": "Nhà xe & Bãi đỗ xe Bệnh viện Đa khoa Xanh Pôn",
+    "dest_name": "Bệnh viện Đa khoa Xanh Pôn",
+    "ward": "Phường Điện Biên",
+    "category": "hospital_lot",
+    "category_label": "🏥 Nhà xe Bệnh viện & Cơ sở y tế",
+    "address": "Số 12 Chu Văn An, P. Điện Biên",
+    "lat": 21.0315,
+    "lng": 105.835,
+    "hourly_rate": 20000,
+    "floors": [
+      "Nhà xe Khu Kỹ thuật cao",
+      "Bãi đỗ Cổng Chu Văn An"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/hospital_benh_vien_da_khoa_xanh_pon.png"
+  },
+  {
+    "id": "cot_co_ha_noi",
+    "name": "Bãi đỗ xe Du lịch Cột cờ Hà Nội - Điện Biên Phủ",
+    "dest_name": "Cột cờ Hà Nội & Bảo tàng Lịch sử Quân sự",
+    "ward": "Phường Điện Biên",
+    "category": "tourism_lot",
+    "category_label": "🏛️ Bãi đỗ xe Công cộng & Khu sự kiện",
+    "address": "Số 28A Điện Biên Phủ, P. Điện Biên",
+    "lat": 21.0325,
+    "lng": 105.8398,
+    "hourly_rate": 20000,
+    "floors": [
+      "Bãi đỗ Khu A (Xe cá nhân)",
+      "Bãi đỗ Khu B (Đoàn tham quan)"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/cot_co_ha_noi.jpg"
+  },
+  {
+    "id": "bv_tim_ha_noi",
+    "name": "Nhà xe & Bãi đỗ xe Bệnh viện Tim Hà Nội",
+    "dest_name": "Bệnh viện Tim Hà Nội",
+    "ward": "Phường Điện Biên",
+    "category": "hospital_lot",
+    "category_label": "🏥 Nhà xe Bệnh viện & Cơ sở y tế",
+    "address": "Số 92 Trần Hưng Đạo (Giáp trục Lê Duẩn - Điện Biên), P. Điện Biên",
+    "lat": 21.0235,
+    "lng": 105.8422,
+    "hourly_rate": 20000,
+    "floors": [
+      "Nhà xe Khu Khám Tim mạch",
+      "Bãi đỗ Cổng Trần Hưng Đạo"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/benh_vien_tim.jpg"
+  },
+  {
+    "id": "hoang_thanh_thang_long",
+    "name": "Bãi đỗ xe Du lịch Hoàng Thành Thăng Long",
+    "dest_name": "Khu Di sản Hoàng Thành Thăng Long",
+    "ward": "Phường Quán Thánh",
+    "category": "tourism_lot",
+    "category_label": "🏛️ Bãi đỗ xe Công cộng & Khu sự kiện",
+    "address": "Số 19C Hoàng Diệu, P. Quán Thánh",
+    "lat": 21.0345,
+    "lng": 105.8398,
+    "hourly_rate": 20000,
+    "floors": [
+      "Bãi đỗ Cổng Hoàng Diệu",
+      "Bãi đỗ Khu Khảo cổ"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/hoang_thanh.jpg"
+  },
+  {
+    "id": "den_quan_thanh",
+    "name": "Bãi đỗ xe Tập trung Đền Quán Thánh - Thanh Niên",
+    "dest_name": "Đền Quán Thánh",
+    "ward": "Phường Quán Thánh",
+    "category": "tourism_lot",
+    "category_label": "🏛️ Bãi đỗ xe Công cộng & Khu sự kiện",
+    "address": "Số 190 Quán Thánh, P. Quán Thánh",
+    "lat": 21.0422,
+    "lng": 105.8388,
+    "hourly_rate": 20000,
+    "floors": [
+      "Khu đỗ xe Đường Thanh Niên",
+      "Khu đỗ xe Vườn hoa Vạn Xuân"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/tourism_sight_den_quan_thanh.jpg"
+  },
+  {
+    "id": "van_mieu_quoc_tu_giam",
+    "name": "Bãi đỗ xe Du lịch Văn Miếu - Quốc Tử Giám",
+    "dest_name": "Văn Miếu - Quốc Tử Giám",
+    "ward": "Phường Quán Thánh",
+    "category": "tourism_lot",
+    "category_label": "🏛️ Bãi đỗ xe Công cộng & Khu sự kiện",
+    "address": "Số 58 Quốc Tử Giám, P. Quán Thánh",
+    "lat": 21.0294,
+    "lng": 105.8361,
+    "hourly_rate": 20000,
+    "floors": [
+      "Bãi đỗ Khu A - Văn Miếu",
+      "Bãi đỗ Khu B - Hồ Văn"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/van_mieu.jpg"
+  },
+  {
+    "id": "lotte_center_lieu_giai",
+    "name": "Tầng hầm Tổ hợp Lotte Center Liễu Giai (Hầm B1–B5)",
+    "dest_name": "TTTM & Tòa tháp Lotte Center Hanoi (65 Tầng)",
+    "ward": "Phường Cống Vị",
+    "category": "mall_basement",
+    "category_label": "🛍️ Tầng hầm TTTM & Tổ hợp mua sắm",
+    "address": "Số 54 Liễu Giai, P. Cống Vị",
+    "lat": 21.0333,
+    "lng": 105.8122,
+    "hourly_rate": 30000,
+    "floors": [
+      "Hầm B2",
+      "Hầm B3",
+      "Hầm B4",
+      "Hầm B5"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 96,
+    "image_url": "/img/landmarks/lotte_center_hanoi_65_tang.jpg"
+  },
+  {
+    "id": "capital_place_lieu_giai",
+    "name": "Tầng hầm Cao ốc Capital Place Liễu Giai (Hầm B1–B3)",
+    "dest_name": "Tòa tháp Đôi Hạng A Capital Place Liễu Giai",
+    "ward": "Phường Cống Vị",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 29 Liễu Giai, P. Cống Vị",
+    "lat": 21.034,
+    "lng": 105.8135,
+    "hourly_rate": 25000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/capital_place_lieu_giai_doi.jpg"
+  },
+  {
+    "id": "vinhomes_metropolis",
+    "name": "Tầng hầm Khu căn hộ Vinhomes Metropolis (Hầm B1–B4)",
+    "dest_name": "Khu đô thị Vinhomes Metropolis Liễu Giai",
+    "ward": "Phường Cống Vị",
+    "category": "residential_lot",
+    "category_label": "🏙️ Tầng hầm Khu đô thị & Chung cư",
+    "address": "Số 29 Liễu Giai (Khối Căn hộ M1–M3), P. Cống Vị",
+    "lat": 21.0335,
+    "lng": 105.8143,
+    "hourly_rate": 25000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/vinhomes_metropolis.jpg"
+  },
+  {
+    "id": "daeha_daewoo_kim_ma",
+    "name": "Tầng hầm Tổ hợp Daewoo & Daeha Kim Mã (Hầm B1–B2)",
+    "dest_name": "Tổ hợp Khách sạn Daewoo & Daeha Business Center",
+    "ward": "Phường Cống Vị",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 360 Kim Mã, P. Cống Vị",
+    "lat": 21.031,
+    "lng": 105.8115,
+    "hourly_rate": 25000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/daeha_business_center.jpg"
+  },
+  {
+    "id": "vincom_pham_ngoc_thach",
+    "name": "Tầng hầm TTTM Vincom Phạm Ngọc Thạch (Hầm B1–B3)",
+    "dest_name": "TTTM Vincom Center Phạm Ngọc Thạch",
+    "ward": "Phường Trung Tự",
+    "category": "mall_basement",
+    "category_label": "🛍️ Tầng hầm TTTM & Tổ hợp mua sắm",
+    "address": "Số 02 Phạm Ngọc Thạch, P. Trung Tự",
+    "lat": 21.0075,
+    "lng": 105.8335,
+    "hourly_rate": 25000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/vincom_pham_ngoc_thach.jpg"
+  },
+  {
+    "id": "dh_y_ha_noi",
+    "name": "Bãi đỗ xe Nội khu Đại học Y Hà Nội",
+    "dest_name": "Trường Đại học Y Hà Nội (HMU)",
+    "ward": "Phường Trung Tự",
+    "category": "campus_lot",
+    "category_label": "🎓 Nhà xe Đại học & Học viện",
+    "address": "Số 01 Tôn Thất Tùng, P. Trung Tự",
+    "lat": 21.0028,
+    "lng": 105.8305,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Giảng đường A1",
+      "Bãi đỗ Khu Hiệu bộ"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/school_dai_hoc_y_ha_noi_hmu.jpg"
+  },
+  {
+    "id": "bv_dai_hoc_y",
+    "name": "Nhà xe & Bãi đỗ xe Bệnh viện Đại học Y Hà Nội",
+    "dest_name": "Bệnh viện Đại học Y Hà Nội",
+    "ward": "Phường Trung Tự",
+    "category": "hospital_lot",
+    "category_label": "🏥 Nhà xe Bệnh viện & Cơ sở y tế",
+    "address": "Số 01 Tôn Thất Tùng (Khu Bệnh viện), P. Trung Tự",
+    "lat": 21.0042,
+    "lng": 105.8315,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Khu Khám bệnh A2",
+      "Bãi đỗ Khu Trung tâm Y khoa"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/dh_y_ha_noi.jpg"
+  },
+  {
+    "id": "bv_cham_cuu_tw",
+    "name": "Nhà xe & Bãi đỗ xe Bệnh viện Châm cứu Trung ương",
+    "dest_name": "Bệnh viện Châm cứu Trung ương",
+    "ward": "Phường Trung Tự",
+    "category": "hospital_lot",
+    "category_label": "🏥 Nhà xe Bệnh viện & Cơ sở y tế",
+    "address": "Số 49 Thái Thịnh, P. Trung Tự",
+    "lat": 21.0108,
+    "lng": 105.8192,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Khu Điều trị",
+      "Bãi đỗ Cổng Thái Thịnh"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/benh_vien_cham_cuu.jpg"
+  },
+  {
+    "id": "vincom_ba_trieu",
+    "name": "Tầng hầm TTTM Vincom Center Bà Triệu (Hầm B1–B3)",
+    "dest_name": "TTTM & Tháp Đôi Vincom Center Bà Triệu",
+    "ward": "Phường Bùi Thị Xuân",
+    "category": "mall_basement",
+    "category_label": "🛍️ Tầng hầm TTTM & Tổ hợp mua sắm",
+    "address": "Số 191 Bà Triệu, P. Bùi Thị Xuân",
+    "lat": 21.0116,
+    "lng": 105.8502,
+    "hourly_rate": 25000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/vincom_center_ba_trieu.jpg"
+  },
+  {
+    "id": "times_city_mega_mall",
+    "name": "Tầng hầm Liên thông Đại Đô thị Times City (Hầm B1–B2)",
+    "dest_name": "Đại Đô thị & TTTM Vincom Mega Mall Times City",
+    "ward": "Phường Bùi Thị Xuân",
+    "category": "mall_basement",
+    "category_label": "🛍️ Tầng hầm TTTM & Tổ hợp mua sắm",
+    "address": "Số 458 Minh Khai (Trục Nam Hai Bà Trưng), P. Bùi Thị Xuân",
+    "lat": 20.9955,
+    "lng": 105.8685,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1 - Khu T1–T11",
+      "Hầm B1 - Khu Park Hill",
+      "Hầm B2 - TTTM Mega Mall"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/times_city.jpg"
+  },
+  {
+    "id": "gelex_tower",
+    "name": "Tầng hầm Cao ốc Gelex Tower Lê Đại Hành (Hầm B1–B3)",
+    "dest_name": "Tòa tháp Tập đoàn Gelex (Gelex Tower)",
+    "ward": "Phường Bùi Thị Xuân",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 52 Lê Đại Hành, P. Bùi Thị Xuân",
+    "lat": 21.0105,
+    "lng": 105.8482,
+    "hourly_rate": 25000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/gelex_tower_le_dai_hanh.jpg"
+  },
+  {
+    "id": "bv_mat_tw",
+    "name": "Nhà xe Bệnh viện Mắt Trung ương",
+    "dest_name": "Bệnh viện Mắt Trung ương",
+    "ward": "Phường Bùi Thị Xuân",
+    "category": "hospital_lot",
+    "category_label": "🏥 Nhà xe Bệnh viện & Cơ sở y tế",
+    "address": "Số 85 Bà Triệu, P. Bùi Thị Xuân",
+    "lat": 21.0168,
+    "lng": 105.8492,
+    "hourly_rate": 20000,
+    "floors": [
+      "Nhà xe Khu Điều trị",
+      "Bãi đỗ Cổng Bà Triệu"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/benh_vien_mat_tw.jpg"
+  },
+  {
+    "id": "bv_bach_mai",
+    "name": "Nhà xe Nhiều tầng Bệnh viện Bạch Mai",
+    "dest_name": "Bệnh viện Bạch Mai",
+    "ward": "Phường Phương Mai",
+    "category": "hospital_lot",
+    "category_label": "🏥 Nhà xe Bệnh viện & Cơ sở y tế",
+    "address": "Số 78 Giải Phóng, P. Phương Mai",
+    "lat": 21.0016,
+    "lng": 105.8402,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Tầng 1",
+      "Nhà xe Tầng 2",
+      "Bãi đỗ Trung tâm Khám bệnh"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/benh_vien_bach_mai.jpg"
+  },
+  {
+    "id": "bv_viet_phap",
+    "name": "Tầng hầm & Bãi đỗ xe Bệnh viện Việt Pháp Hà Nội",
+    "dest_name": "Bệnh viện Việt Pháp Hà Nội",
+    "ward": "Phường Phương Mai",
+    "category": "hospital_lot",
+    "category_label": "🏥 Nhà xe Bệnh viện & Cơ sở y tế",
+    "address": "Số 01 Phương Mai, P. Phương Mai",
+    "lat": 21.0008,
+    "lng": 105.8392,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1 - Tòa nhà mới",
+      "Bãi đỗ Khu Khám Quốc tế"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/benh_vien_viet_phap.jpg"
+  },
+  {
+    "id": "bv_lao_khoa_tw",
+    "name": "Nhà xe & Bãi đỗ xe Bệnh viện Lão khoa Trung ương",
+    "dest_name": "Bệnh viện Lão khoa Trung ương",
+    "ward": "Phường Phương Mai",
+    "category": "hospital_lot",
+    "category_label": "🏥 Nhà xe Bệnh viện & Cơ sở y tế",
+    "address": "Số 1A Phương Mai, P. Phương Mai",
+    "lat": 21.0011,
+    "lng": 105.8396,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Khu Khám bệnh",
+      "Bãi đỗ Cổng Phương Mai"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/benh_vien_lao_khoa.jpg"
+  },
+  {
+    "id": "vcci_tower",
+    "name": "Tầng hầm Cao ốc VCCI Tower Đào Duy Anh (Hầm B1–B3)",
+    "dest_name": "Tòa tháp Liên đoàn Thương mại VCCI Tower",
+    "ward": "Phường Phương Mai",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 09 Đào Duy Anh, P. Phương Mai",
+    "lat": 21.0068,
+    "lng": 105.8418,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/vcci_tower_dao_duy_anh.jpg"
+  },
+  {
+    "id": "bac_a_bank_hq",
+    "name": "Tầng hầm Trụ sở Ngân hàng Bắc Á Đào Duy Anh (Hầm B1–B2)",
+    "dest_name": "Trụ sở Ngân hàng Bắc Á (Bắc Á Bank Tower)",
+    "ward": "Phường Phương Mai",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 09 Đào Duy Anh (Khối Ngân hàng), P. Phương Mai",
+    "lat": 21.0065,
+    "lng": 105.8414,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/ngan_hang_bac_a_bac.jpg"
+  },
+  {
+    "id": "keangnam_landmark_72",
+    "name": "Tầng hầm & Nhà xe Tòa tháp Keangnam Landmark 72",
+    "dest_name": "Tòa tháp Keangnam Hanoi Landmark 72",
+    "ward": "Phường Mễ Trì",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Khu E6 Đường Phạm Hùng, P. Mễ Trì",
+    "lat": 21.0173,
+    "lng": 105.784,
+    "hourly_rate": 25000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Nhà xe nổi Tầng 1",
+      "Nhà xe nổi Tầng 2"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 96,
+    "image_url": "/img/landmarks/keangnam_hanoi_landmark_72.jpg"
+  },
+  {
+    "id": "the_garden_mall",
+    "name": "Tầng hầm TTTM The Garden Mễ Trì (Hầm B1–B2)",
+    "dest_name": "TTTM The Garden Shopping Center",
+    "ward": "Phường Mễ Trì",
+    "category": "mall_basement",
+    "category_label": "🛍️ Tầng hầm TTTM & Tổ hợp mua sắm",
+    "address": "Khu đô thị The Manor, Đường Mễ Trì, P. Mễ Trì",
+    "lat": 21.0152,
+    "lng": 105.7795,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/the_garden_mall.jpg"
+  },
+  {
+    "id": "handico_pham_hung",
+    "name": "Tầng hầm Cao ốc Handico Tower Phạm Hùng (Hầm B1–B2)",
+    "dest_name": "Tòa tháp Tổng Công ty Handico Tower",
+    "ward": "Phường Mễ Trì",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Ngã tư Phạm Hùng - Mễ Trì, P. Mễ Trì",
+    "lat": 21.0162,
+    "lng": 105.7825,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/handico_tower_pham_hung.jpg"
+  },
+  {
+    "id": "vinhomes_dcapitale",
+    "name": "Tầng hầm Tổ hợp Vinhomes D'Capitale (Hầm B1–B3)",
+    "dest_name": "Tổ hợp Đô thị Vinhomes D'Capitale Trần Duy Hưng",
+    "ward": "Phường Mễ Trì",
+    "category": "residential_lot",
+    "category_label": "🏙️ Tầng hầm Khu đô thị & Chung cư",
+    "address": "Số 119 Trần Duy Hưng (Giáp trục Đại lộ Thăng Long), P. Mễ Trì",
+    "lat": 21.0068,
+    "lng": 105.7942,
+    "hourly_rate": 25000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/vinhomes_dcapitale.jpg"
+  },
+  {
+    "id": "tt_hoi_nghi_ncc",
+    "name": "Bãi đỗ xe Sự kiện Trung tâm Hội nghị Quốc gia (NCC)",
+    "dest_name": "Trung tâm Hội nghị Quốc gia (NCC)",
+    "ward": "Phường Mễ Trì",
+    "category": "tourism_lot",
+    "category_label": "🏛️ Bãi đỗ xe Công cộng & Khu sự kiện",
+    "address": "Số 57 Phạm Hùng, P. Mễ Trì",
+    "lat": 21.0065,
+    "lng": 105.7885,
+    "hourly_rate": 20000,
+    "floors": [
+      "Bãi đỗ Quảng trường A",
+      "Bãi đỗ Khu Sự kiện B"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/hoi_nghi_quoc_gia.jpg"
+  },
+  {
+    "id": "svd_my_dinh",
+    "name": "Bãi đỗ xe Quảng trường Sân vận động Quốc gia Mỹ Đình",
+    "dest_name": "Sân vận động Quốc gia Mỹ Đình",
+    "ward": "Phường Mỹ Đình 1",
+    "category": "tourism_lot",
+    "category_label": "🏛️ Bãi đỗ xe Công cộng & Khu sự kiện",
+    "address": "Đường Lê Đức Thọ, P. Mỹ Đình 1",
+    "lat": 21.0205,
+    "lng": 105.7635,
+    "hourly_rate": 20000,
+    "floors": [
+      "Bãi đỗ Quảng trường Đông",
+      "Bãi đỗ Khán đài A–B"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/san_my_dinh.jpg"
+  },
+  {
+    "id": "dh_thuong_mai",
+    "name": "Nhà xe & Bãi đỗ xe Đại học Thương mại",
+    "dest_name": "Trường Đại học Thương mại (TMU)",
+    "ward": "Phường Mỹ Đình 1",
+    "category": "campus_lot",
+    "category_label": "🎓 Nhà xe Đại học & Học viện",
+    "address": "Số 79 Hồ Tùng Mậu, P. Mỹ Đình 1",
+    "lat": 21.0378,
+    "lng": 105.7745,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Khu Giảng đường H",
+      "Bãi đỗ Cổng Hồ Tùng Mậu"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/dh_thuong_mai.jpg"
+  },
+  {
+    "id": "the_manor_my_dinh",
+    "name": "Tầng hầm Khu đô thị The Manor Mỹ Đình (Hầm B1–B2)",
+    "dest_name": "Khu đô thị The Manor Mỹ Đình",
+    "ward": "Phường Mỹ Đình 1",
+    "category": "residential_lot",
+    "category_label": "🏙️ Tầng hầm Khu đô thị & Chung cư",
+    "address": "Đường Mễ Trì, P. Mỹ Đình 1",
+    "lat": 21.0145,
+    "lng": 105.7765,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/the_manor.jpg"
+  },
+  {
+    "id": "song_da_tower",
+    "name": "Tầng hầm Tổ hợp Sông Đà Tower Phạm Hùng (Hầm B1–B2)",
+    "dest_name": "Tổ hợp Văn phòng Sông Đà Tower",
+    "ward": "Phường Mỹ Đình 1",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Đường Phạm Hùng, P. Mỹ Đình 1",
+    "lat": 21.017,
+    "lng": 105.781,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/song_da_tower_pham_hung.jpg"
+  },
+  {
+    "id": "the_zei_my_dinh",
+    "name": "Tầng hầm Tổ hợp The Zei Lê Đức Thọ (Hầm B1–B4)",
+    "dest_name": "Tổ hợp Thương mại & Chung cư The Zei Mỹ Đình",
+    "ward": "Phường Mỹ Đình 1",
+    "category": "residential_lot",
+    "category_label": "🏙️ Tầng hầm Khu đô thị & Chung cư",
+    "address": "Số 08 Lê Đức Thọ, P. Mỹ Đình 1",
+    "lat": 21.0312,
+    "lng": 105.7685,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/the_zei_my_dinh.jpg"
+  },
+  {
+    "id": "aeon_mall_ha_dong",
+    "name": "Bãi đỗ xe Đa tầng & Hầm Aeon Mall Hà Đông",
+    "dest_name": "Đại Siêu thị TTTM Aeon Mall Hà Đông",
+    "ward": "Phường Dương Nội",
+    "category": "mall_basement",
+    "category_label": "🛍️ Tầng hầm TTTM & Tổ hợp mua sắm",
+    "address": "Khu đô thị Dương Nội, P. Dương Nội",
+    "lat": 20.9858,
+    "lng": 105.7538,
+    "hourly_rate": 15000,
+    "floors": [
+      "Hầm B1",
+      "Nhà xe nổi Tầng 2",
+      "Nhà xe nổi Tầng 3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/aeon_mall.jpg"
+  },
+  {
+    "id": "anland_complex",
+    "name": "Tầng hầm Tổ hợp Anland Complex Dương Nội (Hầm B1–B2)",
+    "dest_name": "Tổ hợp Chung cư Anland Complex Dương Nội",
+    "ward": "Phường Dương Nội",
+    "category": "residential_lot",
+    "category_label": "🏙️ Tầng hầm Khu đô thị & Chung cư",
+    "address": "Đường Tố Hữu, KĐT Dương Nội, P. Dương Nội",
+    "lat": 20.9872,
+    "lng": 105.7545,
+    "hourly_rate": 15000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/anland_complex.jpg"
+  },
+  {
+    "id": "nam_cuong_building",
+    "name": "Tầng hầm Cao ốc Nam Cường Building Tố Hữu (Hầm B1–B2)",
+    "dest_name": "Trụ sở Tập đoàn Nam Cường (Nam Cường Building)",
+    "ward": "Phường Dương Nội",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Km 4 Đường Tố Hữu, KĐT Dương Nội, P. Dương Nội",
+    "lat": 20.9882,
+    "lng": 105.7562,
+    "hourly_rate": 15000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/nam_cuong_building_to_huu.jpg"
+  },
+  {
+    "id": "ho_guom_plaza",
+    "name": "Tầng hầm Tổ hợp Hồ Gươm Plaza Trần Phú (Hầm B1–B3)",
+    "dest_name": "TTTM & Văn phòng Hồ Gươm Plaza Hà Đông",
+    "ward": "Phường Mộ Lao",
+    "category": "mall_basement",
+    "category_label": "🛍️ Tầng hầm TTTM & Tổ hợp mua sắm",
+    "address": "Số 102 Trần Phú, P. Mộ Lao",
+    "lat": 20.9805,
+    "lng": 105.786,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/ho_guom_plaza.jpg"
+  },
+  {
+    "id": "lang_viet_kieu_mo_lao",
+    "name": "Nhà xe Cao tầng Khu đô thị Làng Việt Kiều Châu Âu",
+    "dest_name": "Khu đô thị Làng Việt Kiều Châu Âu Mỗ Lao",
+    "ward": "Phường Mộ Lao",
+    "category": "residential_lot",
+    "category_label": "🏙️ Tầng hầm Khu đô thị & Chung cư",
+    "address": "Đường Nguyễn Văn Lộc, KĐT Mỗ Lao, P. Mộ Lao",
+    "lat": 20.9832,
+    "lng": 105.7882,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Tầng 1",
+      "Nhà xe Tầng 2",
+      "Nhà xe Tầng 3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/lang_viet_kieu.jpg"
+  },
+  {
+    "id": "hv_buu_chinh_ptit",
+    "name": "Nhà xe & Bãi đỗ xe Học viện Bưu chính Viễn thông",
+    "dest_name": "Học viện Công nghệ Bưu chính Viễn thông (PTIT)",
+    "ward": "Phường Mộ Lao",
+    "category": "campus_lot",
+    "category_label": "🎓 Nhà xe Đại học & Học viện",
+    "address": "Km 10 Đường Trần Phú, P. Mộ Lao",
+    "lat": 20.981,
+    "lng": 105.7875,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Khu Giảng đường A2",
+      "Bãi đỗ Cổng Trần Phú"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/school_hoc_vien_buu_chinh_vien_thong_ptit.jpg"
+  },
+  {
+    "id": "dh_kien_truc_hn",
+    "name": "Bãi đỗ xe Nội khu Đại học Kiến trúc Hà Nội",
+    "dest_name": "Trường Đại học Kiến trúc Hà Nội (HAU)",
+    "ward": "Phường Mộ Lao",
+    "category": "campus_lot",
+    "category_label": "🎓 Nhà xe Đại học & Học viện",
+    "address": "Km 10 Đường Nguyễn Trãi - Trần Phú, P. Mộ Lao",
+    "lat": 20.9822,
+    "lng": 105.789,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Khu Nhà H",
+      "Bãi đỗ Khu Giảng đường I"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/school_dai_hoc_kien_truc_ha_noi_hau.jpg"
+  },
+  {
+    "id": "dh_ha_noi_hanu",
+    "name": "Nhà xe & Bãi đỗ xe Trường Đại học Hà Nội",
+    "dest_name": "Trường Đại học Hà Nội (HANU)",
+    "ward": "Phường Mộ Lao",
+    "category": "campus_lot",
+    "category_label": "🎓 Nhà xe Đại học & Học viện",
+    "address": "Km 9 Đường Nguyễn Trãi (Giáp ranh Mộ Lao - Trung Văn), P. Mộ Lao",
+    "lat": 20.9895,
+    "lng": 105.7955,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Khu Giảng đường C",
+      "Bãi đỗ Sân vận động HANU"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/school_dai_hoc_ha_noi_hanu.jpg"
+  },
+  {
+    "id": "aeon_mall_long_bien",
+    "name": "Nhà xe Đa tầng & Bãi đỗ xe Aeon Mall Long Biên",
+    "dest_name": "TTTM Aeon Mall Long Biên",
+    "ward": "Phường Long Biên",
+    "category": "mall_basement",
+    "category_label": "🛍️ Tầng hầm TTTM & Tổ hợp mua sắm",
+    "address": "Số 27 Cổ Linh, P. Long Biên",
+    "lat": 21.0268,
+    "lng": 105.9015,
+    "hourly_rate": 15000,
+    "floors": [
+      "Bãi đỗ Tầng 1",
+      "Nhà xe Tầng 2",
+      "Nhà xe Tầng 3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/aeon_mall.jpg"
+  },
+  {
+    "id": "bv_tam_anh_long_bien",
+    "name": "Nhà xe & Bãi đỗ xe Bệnh viện Đa khoa Tâm Anh",
+    "dest_name": "Bệnh viện Đa khoa Tâm Anh Hà Nội",
+    "ward": "Phường Long Biên",
+    "category": "hospital_lot",
+    "category_label": "🏥 Nhà xe Bệnh viện & Cơ sở y tế",
+    "address": "Số 108 Hoàng Như Tiếp, Quận Long Biên, P. Long Biên",
+    "lat": 21.0418,
+    "lng": 105.8785,
+    "hourly_rate": 20000,
+    "floors": [
+      "Nhà xe Khu Khám Quốc tế",
+      "Bãi đỗ Khu Nội trú"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/hospital_benh_vien_da_khoa_tam_anh_ha_noi.jpg"
+  },
+  {
+    "id": "vinhomes_ocean_park_lb",
+    "name": "Nhà xe Đa tầng Tổ hợp Vinhomes Ocean Park",
+    "dest_name": "Đại Đô thị Vinhomes Ocean Park (Cửa ngõ Đông Hà Nội)",
+    "ward": "Phường Long Biên",
+    "category": "residential_lot",
+    "category_label": "🏙️ Tầng hầm Khu đô thị & Chung cư",
+    "address": "Trục Cổ Linh - Cao tốc Hà Nội (Cửa ngõ Long Biên - Gia Lâm), P. Long Biên",
+    "lat": 20.992,
+    "lng": 105.946,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe nổi Tầng 1",
+      "Nhà xe nổi Tầng 2",
+      "Nhà xe nổi Tầng 3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/vinhomes_ocean_park.jpg"
+  },
+  {
+    "id": "mipec_riverside",
+    "name": "Tầng hầm Tổ hợp Mipec Riverside Ngọc Lâm (Hầm B1–B3)",
+    "dest_name": "TTTM & Tổ hợp Mipec Riverside Long Biên",
+    "ward": "Phường Ngọc Lâm",
+    "category": "mall_basement",
+    "category_label": "🛍️ Tầng hầm TTTM & Tổ hợp mua sắm",
+    "address": "Số 02 Phố Long Biên 2, P. Ngọc Lâm",
+    "lat": 21.0425,
+    "lng": 105.8655,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/mipec_riverside.jpg"
+  },
+  {
+    "id": "plaschem_tower",
+    "name": "Tầng hầm Cao ốc Plaschem Tower (Hầm B1–B2)",
+    "dest_name": "Tòa nhà Văn phòng Plaschem Tower Nguyễn Văn Cừ",
+    "ward": "Phường Ngọc Lâm",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 562 Nguyễn Văn Cừ, P. Ngọc Lâm",
+    "lat": 21.045,
+    "lng": 105.878,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/plaschem_tower_nguyen_cu.jpg"
+  },
+  {
+    "id": "vietnam_airlines_hq",
+    "name": "Bãi đỗ xe & Tầng hầm Tổng Công ty Hàng không Việt Nam",
+    "dest_name": "Trụ sở Tổng Công ty Hàng không Việt Nam (Vietnam Airlines)",
+    "ward": "Phường Ngọc Lâm",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 200 Nguyễn Sơn, P. Ngọc Lâm",
+    "lat": 21.0398,
+    "lng": 105.8742,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1 - Khối Điều hành",
+      "Bãi đỗ Khu Văn phòng"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/tong_cong_ty_hang_khong.jpg"
+  },
+  {
+    "id": "lotte_mall_tay_ho",
+    "name": "Tầng hầm Đại Tổ hợp Lotte Mall West Lake (Hầm B1–B2)",
+    "dest_name": "Đại Tổ hợp TTTM Lotte Mall West Lake Hanoi",
+    "ward": "Phường Xuân Tảo",
+    "category": "mall_basement",
+    "category_label": "🛍️ Tầng hầm TTTM & Tổ hợp mua sắm",
+    "address": "Số 272 Võ Chí Công, P. Xuân Tảo",
+    "lat": 21.0738,
+    "lng": 105.8115,
+    "hourly_rate": 25000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Bãi đỗ Quảng trường"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/lotte_mall_tay_ho.jpg"
+  },
+  {
+    "id": "hv_tai_chinh_aof",
+    "name": "Nhà xe & Bãi đỗ xe Học viện Tài chính",
+    "dest_name": "Học viện Tài chính (AOF)",
+    "ward": "Phường Xuân Tảo",
+    "category": "campus_lot",
+    "category_label": "🎓 Nhà xe Đại học & Học viện",
+    "address": "Số 58 Lê Văn Hiến (Cụm Bắc Từ Liêm - Tây Hồ Tây), P. Xuân Tảo",
+    "lat": 21.0715,
+    "lng": 105.772,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Khu Giảng đường",
+      "Bãi đỗ Khu Hiệu bộ"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/school_hoc_vien_tai_chinh_aof.jpg"
+  },
+  {
+    "id": "kdt_starlake",
+    "name": "Tầng hầm Tổ hợp Starlake Tây Hồ Tây (Hầm B1–B2)",
+    "dest_name": "Khu đô thị Quốc tế Starlake Tây Hồ Tây",
+    "ward": "Phường Xuân Tảo",
+    "category": "residential_lot",
+    "category_label": "🏙️ Tầng hầm Khu đô thị & Chung cư",
+    "address": "Đường Nguyễn Văn Huyên kéo dài, P. Xuân Tảo",
+    "lat": 21.0598,
+    "lng": 105.802,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/kdt_starlake.jpg"
+  },
+  {
+    "id": "kdt_ciputra",
+    "name": "Tầng hầm Khu đô thị Quốc tế Ciputra (Hầm B1–B2)",
+    "dest_name": "Khu đô thị Quốc tế Ciputra Nam Thăng Long",
+    "ward": "Phường Xuân Tảo",
+    "category": "residential_lot",
+    "category_label": "🏙️ Tầng hầm Khu đô thị & Chung cư",
+    "address": "Đường Võ Chí Công - Phạm Văn Đồng, P. Xuân Tảo",
+    "lat": 21.0765,
+    "lng": 105.798,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/kdt_ciputra.jpg"
+  },
+  {
+    "id": "royal_city_mega_mall",
+    "name": "Tầng hầm Đại Đô thị Royal City 72A Nguyễn Trãi (Hầm B1–B2)",
+    "dest_name": "Đại Đô thị & TTTM Vincom Mega Mall Royal City",
+    "ward": "Phường Thượng Đình",
+    "category": "mall_basement",
+    "category_label": "🛍️ Tầng hầm TTTM & Tổ hợp mua sắm",
+    "address": "Số 72A Nguyễn Trãi, P. Thượng Đình",
+    "lat": 21.0028,
+    "lng": 105.8164,
+    "hourly_rate": 25000,
+    "floors": [
+      "Hầm B1 - Khu R1–R3",
+      "Hầm B1 - Khu R4–R6",
+      "Hầm B2 - TTTM Mega Mall"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/royal_city.jpg"
+  },
+  {
+    "id": "dh_khtn_vnu",
+    "name": "Bãi đỗ xe Nội khu Đại học Khoa học Tự nhiên",
+    "dest_name": "Trường Đại học Khoa học Tự nhiên (VNU-HUS)",
+    "ward": "Phường Thượng Đình",
+    "category": "campus_lot",
+    "category_label": "🎓 Nhà xe Đại học & Học viện",
+    "address": "Số 334 Nguyễn Trãi, P. Thượng Đình",
+    "lat": 20.9985,
+    "lng": 105.8085,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Khu Giảng đường T",
+      "Bãi đỗ Khu Hiệu bộ"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/school_dai_hoc_khoa_hoc_tu_nhien.jpg"
+  },
+  {
+    "id": "dh_khxh_nhan_van",
+    "name": "Nhà xe & Bãi đỗ xe Đại học KHXH & Nhân văn",
+    "dest_name": "Trường Đại học Khoa học Xã hội và Nhân văn (USSH)",
+    "ward": "Phường Thượng Đình",
+    "category": "campus_lot",
+    "category_label": "🎓 Nhà xe Đại học & Học viện",
+    "address": "Số 336 Nguyễn Trãi, P. Thượng Đình",
+    "lat": 20.998,
+    "lng": 105.8076,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Khu Nhà E",
+      "Bãi đỗ Khu Nhà A–B"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/school_dai_hoc_khxh_nhan_van.jpg"
+  },
+  {
+    "id": "mb_grand_tower",
+    "name": "Tầng hầm Trụ sở Ngân hàng Quân đội MB Lê Văn Lương (Hầm B1–B3)",
+    "dest_name": "Trụ sở Ngân hàng Quân đội (MB Grand Tower)",
+    "ward": "Phường Thượng Đình",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 18 Lê Văn Lương, P. Thượng Đình",
+    "lat": 21.0052,
+    "lng": 105.8042,
+    "hourly_rate": 25000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/ngan_hang_quan_doi_mb.jpg"
+  },
+  {
+    "id": "diamond_flower_tower",
+    "name": "Tầng hầm Cao ốc Diamond Flower Hoàng Đạo Thúy (Hầm B1–B3)",
+    "dest_name": "Tòa tháp Diamond Flower Tower Lê Văn Lương",
+    "ward": "Phường Thượng Đình",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 48 Lê Văn Lương, P. Thượng Đình",
+    "lat": 21.0048,
+    "lng": 105.8025,
+    "hourly_rate": 25000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/diamond_flower_tower.jpg"
+  },
+  {
+    "id": "pan_pacific_hanoi",
+    "name": "Tầng hầm Tổ hợp Pan Pacific Đường Thanh Niên (Hầm B1–B2)",
+    "dest_name": "Tổ hợp Khách sạn & Văn phòng Pan Pacific Hanoi",
+    "ward": "Phường Trúc Bạch",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 01 Đường Thanh Niên, P. Trúc Bạch",
+    "lat": 21.0435,
+    "lng": 105.8395,
+    "hourly_rate": 30000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/pan_pacific_office_tower.jpg"
+  },
+  {
+    "id": "evn_tower_cua_bac",
+    "name": "Tầng hầm Tòa tháp Đôi EVN Tower Cửa Bắc (Hầm B1–B3)",
+    "dest_name": "Trụ sở Tập đoàn Điện lực Việt Nam (EVN Tower)",
+    "ward": "Phường Trúc Bạch",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 11 Cửa Bắc, P. Trúc Bạch",
+    "lat": 21.0412,
+    "lng": 105.8422,
+    "hourly_rate": 25000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/dien_luc_viet_nam_evn.jpg"
+  },
+  {
+    "id": "chua_tran_quoc_truc_bach",
+    "name": "Bãi đỗ xe Tập trung Chùa Trấn Quốc - Thanh Niên",
+    "dest_name": "Chùa Trấn Quốc & Khu thắng cảnh Hồ Tây",
+    "ward": "Phường Trúc Bạch",
+    "category": "tourism_lot",
+    "category_label": "🏛️ Bãi đỗ xe Công cộng & Khu sự kiện",
+    "address": "Đường Thanh Niên, P. Trúc Bạch",
+    "lat": 21.0478,
+    "lng": 105.8372,
+    "hourly_rate": 20000,
+    "floors": [
+      "Bãi đỗ Khu A - Chùa Trấn Quốc",
+      "Bãi đỗ Khu B - Đường Thanh Niên"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/chua_tran_quoc.jpg"
+  },
+  {
+    "id": "petrovietnam_hq",
+    "name": "Tầng hầm Trụ sở Tập đoàn Petrovietnam 18 Láng Hạ (Hầm B1–B2)",
+    "dest_name": "Trụ sở Tập đoàn Dầu khí Quốc gia Việt Nam (Petrovietnam)",
+    "ward": "Phường Láng Thượng",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 18 Láng Hạ, P. Láng Thượng",
+    "lat": 21.0172,
+    "lng": 105.8165,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/dau_khi_quoc_gia_petrovietnam.jpg"
+  },
+  {
+    "id": "vien_huyet_hoc_tw",
+    "name": "Nhà xe & Bãi đỗ xe Viện Huyết học - Truyền máu TW",
+    "dest_name": "Viện Huyết học - Truyền máu Trung ương",
+    "ward": "Phường Dịch Vọng Hậu",
+    "category": "hospital_lot",
+    "category_label": "🏥 Nhà xe Bệnh viện & Cơ sở y tế",
+    "address": "Phố Phạm Văn Bạch, P. Dịch Vọng Hậu",
+    "lat": 21.0252,
+    "lng": 105.7895,
+    "hourly_rate": 15000,
+    "floors": [
+      "Nhà xe Khu Hiến máu",
+      "Bãi đỗ Khu Điều trị"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/hospital_vien_huyet_hoc_va_truyen_mau_tw.jpg"
+  },
+  {
+    "id": "eurowindow_tran_duy_hung",
+    "name": "Tầng hầm Cao ốc Eurowindow MultiComplex (Hầm B1–B3)",
+    "dest_name": "Tòa tháp Eurowindow MultiComplex Trần Duy Hưng",
+    "ward": "Phường Thượng Đình",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 27 Trần Duy Hưng, P. Thượng Đình",
+    "lat": 21.0108,
+    "lng": 105.8022,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2",
+      "Hầm B3"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 72,
+    "image_url": "/img/landmarks/eurowindow_multicomplex_tran_duy_hung.jpg"
+  },
+  {
+    "id": "petrolimex_hq_kham_thien",
+    "name": "Tầng hầm Tòa nhà Tập đoàn Petrolimex Khâm Thiên (Hầm B1–B2)",
+    "dest_name": "Trụ sở Tập đoàn Xăng dầu Việt Nam (Petrolimex)",
+    "ward": "Phường Quang Trung",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 01 Khâm Thiên, P. Quang Trung",
+    "lat": 21.0188,
+    "lng": 105.8405,
+    "hourly_rate": 20000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/xang_dau_viet_nam_petrolimex.jpg"
+  },
+  {
+    "id": "tpbank_hq_ly_thuong_kiet",
+    "name": "Tầng hầm Trụ sở Ngân hàng TPBank Lý Thường Kiệt (Hầm B1–B2)",
+    "dest_name": "Trụ sở Ngân hàng TPBank (TPBank Building)",
+    "ward": "Phường Hàng Trống",
+    "category": "office_building",
+    "category_label": "🏢 Tầng hầm Trụ sở & Cao ốc",
+    "address": "Số 57 Lý Thường Kiệt, P. Hàng Trống",
+    "lat": 21.0246,
+    "lng": 105.8462,
+    "hourly_rate": 25000,
+    "floors": [
+      "Hầm B1",
+      "Hầm B2"
+    ],
+    "slots_per_floor": 24,
+    "total_slots": 48,
+    "image_url": "/img/landmarks/ngan_hang_tpbank_tpbank.jpg"
+  }
+]
